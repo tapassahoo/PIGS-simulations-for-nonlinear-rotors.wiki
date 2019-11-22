@@ -11,7 +11,7 @@
 1. ### Simulations for N=11 at fixed tau = 0.001 K-1
 **A set of nearest neighbouring distances -**
 
-`r = [2.5, 3.0, 3.5, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0] Angstrom `
+`r = [2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0] Angstrom `
  
 `P = [4, 6, 8, 10, 12, 14, 16, 18, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
 
@@ -23,9 +23,9 @@
 
 ### Data stored in graham
 
-`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-RptrVALUEAngstrom-tau0.005Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* !Done`
+`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-RptrVALUEAngstrom-tau0.001Kinv-Blocks10000-Passes100-System11-p-H2O-e0vsbeads* `
 
-`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-RptrVALUEAngstrom-tau0.005Kinv-Blocks10000-Passes100-System10-p-H2O-e0vsbeads*`
+> Current status: Running
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
