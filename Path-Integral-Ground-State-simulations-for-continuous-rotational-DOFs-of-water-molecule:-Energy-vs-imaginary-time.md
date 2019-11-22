@@ -1,6 +1,5 @@
 Welcome to the PIGS-simulations-for-nonlinear-rotors wiki!
 
-# A List of simulations have been performed for the estimation of ground state properties for many nonlinear rotors systems.
 
 Rotational constants are given below 
 
