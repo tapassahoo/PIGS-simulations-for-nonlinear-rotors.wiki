@@ -1,7 +1,7 @@
 Welcome to the PIGS-simulations-for-nonlinear-rotors wiki!
 
 
-Rotational constants are given below 
+Rotational constants used for a water molecule are given below 
 
 `A = 27.877 cm-1`
 `B = 14.512 cm-1`
