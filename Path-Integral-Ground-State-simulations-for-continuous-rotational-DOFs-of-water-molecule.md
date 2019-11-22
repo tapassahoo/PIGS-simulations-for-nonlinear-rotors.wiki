@@ -29,10 +29,6 @@
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-* self.step = [0.3 for i in range(10)] r = [5.0, 6.0, 7.0, 8.0, 9.0, 10.0] Angstrom
-* self.step = [0.2 for i in range(10)] r = [3.5, 4.0] Angstrom
-* self.step = [0.15 for i in range(10)] r = 3.0 Angstrom
-* self.step = [0.1 for i in range(10)] r = 2.5 Angstrom
-* self.step = [0.07 for i in range(10)] r = 2.0 Angstrom
+* self.step = [0.1 for i in range(100)]
 
 Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final results are shown for preskip 0.
