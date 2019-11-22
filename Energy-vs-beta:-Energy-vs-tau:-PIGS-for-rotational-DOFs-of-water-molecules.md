@@ -1,10 +1,16 @@
-> Rotational constants used for a water molecule are given below 
+Rotational constants used for a water molecule are given below 
 
-> `A = 27.877 cm-1`
-> `B = 14.512 cm-1`
-> `C = 9.285 cm-1`
+``A = 27.877 cm-1``
+``B = 14.512 cm-1``
+``C = 9.285 cm-1``
 
-> We have performed the simulations on TIP4P/2005 model potential. In our code we use calling_tip4p_2005.f subroutine.
+We have performed the simulations on **TIP4P/2005** model potential. In our code we use calling_tip4p_2005.f subroutine.
+
+**Expectation values are estimated at the last MC Pass in MC simulations.**
+
+Data stored in **graham.computecanada.ca**
+
+Current status: **Running**
 
 ***
 
@@ -19,13 +25,10 @@
 
 `MC Pass=100`
 
-### Expectation values are estimated at the last MC Pass in MC simulations.
-
-### Data stored in graham
+***
 
 `/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-RptrVALUEAngstrom-tau0.001Kinv-Blocks10000-Passes100-System11-p-H2O-e0vsbeads* `
 
-> Current status: Running
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
