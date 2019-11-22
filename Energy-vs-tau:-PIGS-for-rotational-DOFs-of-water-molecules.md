@@ -27,7 +27,7 @@ Current status: **Running**
 
 ***
 
-`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-RptrVALUEAngstrom-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
+`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-Rpt**r**EAngstrom-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
 
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
