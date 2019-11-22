@@ -6,6 +6,12 @@
 
 > We have performed the simulations on TIP4P/2005 model potential. In our code we use calling_tip4p_2005.f subroutine.
 
+> Expectation values are estimated at the last MC Pass in MC simulations.
+
+> Data stored in graham
+
+> Current status: Running
+
 ***
 
 1. ### Simulations for N=11 at fixed tau = 0.001 K-1
@@ -19,13 +25,10 @@
 
 `MC Pass=100`
 
-### Expectation values are estimated at the last MC Pass in MC simulations.
-
-### Data stored in graham
+***
 
 `/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-RptrVALUEAngstrom-tau0.001Kinv-Blocks10000-Passes100-System11-p-H2O-e0vsbeads* `
 
-> Current status: Running
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
