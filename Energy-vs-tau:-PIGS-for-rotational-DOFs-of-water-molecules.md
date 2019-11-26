@@ -17,7 +17,7 @@ Current status: **Running**
 1. ### Simulations for N=11 at fixed beta = 0.05 K-1
 **A set of nearest neighbouring distances -**
 
-* `r = [2.2 - 5.0 in increment 0.1] Angstrom `
+* `r = [2.3 - 5.0 in increment 0.1] Angstrom `
 * `r = [5.2 - 10.0 in increment 0.2] Angstrom `
  
 `P = [4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30, 34, 40, 44, 50, 60, 70, 80, 90, 100] `
