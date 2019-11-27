@@ -47,11 +47,10 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 
 ***
 
-2. ### Simulations for N=11 at fixed beta = 0.05 K-1
+2. ### Simulations for N=11 at fixed beta = 0.1 K-1
 **A set of nearest neighbouring distances -**
 
-* `r = [2.3 - 5.0 in increment 0.1] Angstrom `
-* `r = [5.2 - 10.0 in increment 0.2] Angstrom `
+* `r = [8.2 - 10.0 in increment 0.2] Angstrom `
  
 `P = [4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30, 34, 40, 44, 50, 60, 70, 80, 90, 100] `
 
@@ -61,19 +60,14 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 
 ***
 
-`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-Rpt**r**EAngstrom-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
+`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
 
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-* self.step=[0.7,0.4,0.3,0.28,0.24,0.22,0.2,0.2,0.15,0.15,0.15,0.15,0.12,0.12,0.12,0.1,0.1,0.08,0.08,0.08] 
-**r = [5.0-10.0] Angstrom**
-* self.step=[0.5,0.3,0.25,0.25,0.24,0.22,0.2,0.2,0.15,0.15,0.15,0.15,0.12,0.12,0.12,0.1,0.1,0.08,0.08,0.08] **r = [4.0-4.9] Angstrom**
-* self.step=[0.3,0.3,0.25,0.25,0.24,0.22,0.2,0.2,0.15,0.15,0.15,0.15,0.12,0.12,0.12,0.1,0.1,0.08,0.08,0.08] **r = [3.6-3.9] Angstrom**
-* self.step=[0.28,0.28,0.25,0.25,0.24,0.22,0.2,0.2,0.15,0.15,0.15,0.15,0.12,0.12,0.12,0.1,0.1,0.08,0.08,0.08] **r = [3.4-3.5] Angstrom**
-* self.step=[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.15,0.15,0.15,0.15,0.12,0.12,0.12,0.1,0.1,0.08,0.08,0.08] **r = [3.1-3.3] Angstrom**
-* self.step=[0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.12,0.12,0.12,0.1,0.1,0.08,0.08,0.08] **r = [2.8-3.0] Angstrom**
-* self.step=[0.10,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.1,0.1,0.08,0.08,0.08] **r = [2.5-2.7] Angstrom**
-* self.step=[0.08,0.08,0.08,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.09,0.08,0.08,0.08,0.08,0.08] **r = [2.3-2.4] Angstrom**
+* self.step=[2.0,1.2,1.0,0.8,0.4,0.28,0.25,0.24,0.22,0.2,0.2,0.2,0.15,0.15,0.15,0.12,0.12,0.1,0.1,0.1] 
+**r = [10.0] Angstrom**
+* self.step=[1.5,1.2,1.0,0.8,0.4,0.28,0.25,0.24,0.22,0.2,0.2,0.2,0.15,0.15,0.15,0.12,0.12,0.1,0.1,0.1] 
+**r = [8.0] Angstrom**
 
 Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final results are shown for preskip 0.
