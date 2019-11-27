@@ -70,6 +70,8 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 
 Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final results are shown for preskip 0.
 
+***
+
 3. ### Simulations for N=11 at fixed beta = 0.025 K-1
 **A set of nearest neighbouring distances -**
 
