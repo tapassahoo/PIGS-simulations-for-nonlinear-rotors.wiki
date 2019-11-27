@@ -91,6 +91,6 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
 * self.step=[0.08,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.08,0.08,0.07,0.07,0.07,0.06,0.06,0.05,0.05]
-**r = [2.3] Angstrom**
+**r = [2.3-2.4] Angstrom**
 
 Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final results are shown for preskip 0.
