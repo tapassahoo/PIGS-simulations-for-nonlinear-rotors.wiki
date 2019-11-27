@@ -10,7 +10,7 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 Data stored in **graham.computecanada.ca**
 
-Current status: **Running**
+Current status: **Completed**
 
 ***
 
@@ -34,4 +34,4 @@ Current status: **Running**
 
 self.step = [0.1 for i in range(100)]
 
-Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final results are shown for preskip 0.
+_Final results are produced by skipping 0 and 5000 data points from the beginning. Final results have been published by excluding 5000 data points from the begining._
