@@ -75,7 +75,7 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 3. ### Simulations for N=11 at fixed beta = 0.025 K-1
 **A set of nearest neighbouring distances -**
 
-* `r = [2.3 - 3.3 in increment 0.1] Angstrom `
+* `r = [2.3 - 4.0 in increment 0.1] Angstrom `
  
 `P = [4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30, 34, 40, 44, 50, 60, 70, 80, 90, 100] `
 
