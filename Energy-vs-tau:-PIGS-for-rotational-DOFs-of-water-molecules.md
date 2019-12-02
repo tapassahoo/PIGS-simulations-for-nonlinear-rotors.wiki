@@ -87,6 +87,7 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 
 `/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-Rpt**r**EAngstrom-beta0.025Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
 
+For final run: `/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.025Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
