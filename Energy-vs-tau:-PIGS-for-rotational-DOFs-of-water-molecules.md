@@ -65,12 +65,16 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 For final run: 
 
 * `r = [6.2 - 10.0 in increment 0.2] Angstrom `
+
 `/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
 * self.step=[2.0,1.2,1.0,0.8,0.4,0.28,0.25,0.24,0.22,0.2,0.2,0.2,0.15,0.15,0.15,0.12,0.12,0.1,0.1,0.1]
 **r = [8.2-10.0] Angstrom**
+
+* self.step=[1.1,1.0,1.0,0.8,0.4,0.28,0.25,0.24,0.22,0.2,0.2,0.2,0.15,0.15,0.15,0.12,0.12,0.1,0.1,0.1]
+**r = [6.2-8.0] Angstrom**
 
 Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final results are shown for preskip 0.
 
