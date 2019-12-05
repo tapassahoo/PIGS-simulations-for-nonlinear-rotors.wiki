@@ -33,7 +33,6 @@ Current status: **Running**
 For final run: 
 
 * `r = [4.1 - 5.0 in increment 0.1] Angstrom `
-
 * `r = [5.2 - 7.0 in increment 0.1] Angstrom `
 
 `/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
