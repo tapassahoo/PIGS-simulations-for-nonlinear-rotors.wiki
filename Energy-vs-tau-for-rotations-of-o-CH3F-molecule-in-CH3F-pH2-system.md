@@ -13,20 +13,20 @@ Current status: **Completed**
 
 ***
 
-1. ### Simulations for N=1 at fixed tau = 0.001 K-1
+1. ### Simulations for N=1 at fixed beta = 0.1 K-1
 **A set of nearest neighbouring distances -**
 
 `r = 3.7 Angstrom `
  
-`P = [4, 6, 8, 10, 12, 14, 16, 18, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
 
-`MC Blocks=100,000`
+`MC Blocks=200,000`
 
-`MC Pass=100`
+`MC Pass=200`
 
 ***
 
-`/work/tapas/symmetric-top/PIGS-RotDOFs-Rpt3.7Angstrom-tau0.001Kinv-Blocks100000-Passes100-System1-o-CH3F-e0vsbeads* `
+`/work/tapas/symmetric-top/PIGS-RotDOFs-Rpt3.7Angstrom-beta0.1Kinv-Blocks200000-Passes200-System1-o-CH3F-e0vsbeads* `
 
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
