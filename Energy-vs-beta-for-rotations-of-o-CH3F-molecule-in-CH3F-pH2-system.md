@@ -1,4 +1,4 @@
-Rotational constants used for a water molecule are given below 
+Rotational constants used for a CH3F molecule are given below 
 
 ``A = 5.1820 cm-1``
 ``B = 0.851794 cm-1``
