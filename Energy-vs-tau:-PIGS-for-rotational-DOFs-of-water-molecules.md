@@ -183,7 +183,10 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 **r = [3.7-4.0] Angstrom**
 
 * self.step=[0.30,0.25,0.18,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
-**r = [4.1-4.5] Angstrom**
+**r = [4.1-4.6] Angstrom**
+
+* self.step=[0.35,0.25,0.18,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
+**r = [4.7-4.6] Angstrom**
 
 Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
 
