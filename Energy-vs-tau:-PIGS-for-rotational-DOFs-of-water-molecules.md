@@ -151,6 +151,8 @@ For final run: `/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-b
 
 Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final results are shown for preskip 0.
 
+***
+
 4. ### Simulations for N=2 at fixed beta = 0.1 K-1
 **A set of nearest neighbouring distances -**
 
@@ -171,8 +173,8 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 * self.step=[0.16,0.15,0.14,0.14,0.13,0.13,0.12,0.12,0.12,0.11,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.06,0.05]
 **r = [3.0-3.1] Angstrom**
 
-* self.step=[1.1,1.0,1.0,0.8,0.4,0.28,0.25,0.24,0.22,0.2,0.2,0.2,0.15,0.15,0.15,0.12,0.12,0.1,0.1,0.1]
-**r = [6.2-8.0] Angstrom**
+* self.step=[0.18,0.17,0.16,0.15,0.14,0.13,0.12,0.12,0.12,0.11,0.08,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
+**r = [3.2-3.3] Angstrom**
 
 Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
 
