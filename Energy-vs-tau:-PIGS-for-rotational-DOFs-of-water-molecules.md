@@ -80,7 +80,7 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 2. ### Simulations for N=11 at fixed beta = 0.1 K-1
 **A set of nearest neighbouring distances -**
 
-* `r = [8.2 - 10.0 in increment 0.2] Angstrom `
+* `r = [6.2 - 10.0 in increment 0.2] Angstrom `
  
 `P = [4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30, 34, 40, 44, 50, 60, 70, 80, 90, 100] `
 
@@ -89,12 +89,6 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 `MC Pass=100`
 
 ***
-
-`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
-
-For final run: 
-
-* `r = [6.2 - 10.0 in increment 0.2] Angstrom `
 
 `/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
 
