@@ -16,9 +16,6 @@ Current status: **Running**
 
 1. ### Simulations for N=11 at fixed beta = 0.05 K-1
 **A set of nearest neighbouring distances -**
-
-* `r = [2.3 - 5.0 in increment 0.1] Angstrom `
-* `r = [5.2 - 10.0 in increment 0.2] Angstrom `
  
 `P = [4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 30, 34, 40, 44, 50, 60, 70, 80, 90, 100] `
 
@@ -28,15 +25,10 @@ Current status: **Running**
 
 ***
 
-`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-Rpt**r**EAngstrom-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
-
-For final run: 
-
 * `r = [4.1 - 5.0 in increment 0.1] Angstrom `
 * `r = [5.2 - 7.0 in increment 0.2] Angstrom `
 
 `/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-e0vsbeads* `
-
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
