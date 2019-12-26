@@ -158,10 +158,10 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
 * self.step=[0.17,0.16,0.15,0.14,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05]
-**r = [3.0-3.1] Angstrom**
+**r = [3.0] Angstrom**
 
 * self.step=[0.2,0.18,0.16,0.15,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
-**r = [3.2-3.4] Angstrom**
+**r = [3.1-3.4] Angstrom**
 
 * self.step=[0.3,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
 **r = [3.5-4.0] Angstrom**
