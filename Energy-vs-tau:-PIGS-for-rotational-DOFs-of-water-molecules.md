@@ -143,19 +143,22 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 4. ### Simulations for N=2 at fixed beta = 0.1 K-1
 **A set of nearest neighbouring distances -**
 
-* `r = [3.0 - 6.5 in increment 0.1] Angstrom `
+* `r = [2.4 - 10.0 in increment 0.1] Angstrom `
  
 `P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 250, 300, 350, 400] `
 
 `MC Blocks=10,000`
 
-`MC Pass=200`
+`MC Pass=100`
 
 ***
 
-`/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks10000-Passes200-System2-p-H2O-e0vsbeads* `
+`/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
+
+* self.step=[0.13,0.13,0.13,0.13,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05]
+**r = [2.4-2.5] Angstrom**
 
 * self.step=[0.17,0.16,0.15,0.14,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05]
 **r = [2.6-3.0] Angstrom**
