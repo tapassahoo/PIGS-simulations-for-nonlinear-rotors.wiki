@@ -182,9 +182,13 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 4. ### Simulations for N=2 at fixed beta = 0.1 K-1
 **A set of nearest neighbouring distances -**
 
-* `r = [2.4 - 10.0 in increment 0.1] Angstrom `
+* `r = [2.4 - 4.0 in increment 0.1] Angstrom `
  
 `P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 250, 300, 350, 400] `
+
+* `r = [4.1 - 10.0 in increment 0.1] Angstrom `
+ 
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
 
 `MC Blocks=10,000`
 
