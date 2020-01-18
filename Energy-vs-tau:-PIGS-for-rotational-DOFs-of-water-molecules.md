@@ -223,3 +223,31 @@ Current status: **Completed in graham.computecanada.ca**
 Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
 
 ***
+
+### 4. 2. Energy vs tau at fixed beta = 0.2 K-1
+
+**A set of nearest neighbouring distances -**
+
+* `r = [8.1 - 10.0 in increment 0.1] Angstrom `
+ 
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
+
+`MC Blocks=10,000`
+
+`MC Pass=100`
+
+Current status: **Completed in feynman.uwaterloo.ca**
+
+***
+
+`/work/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* `
+
+**self.step in inputFile.py is a list of MC step size for angular DOFs.**
+
+* self.step=[2.0, 0.4, 0.3, 0.25, 0.20, 0.20, 0.18, 0.15, 0.15, 0.15, 0.14, 0.12, 0.10, 0.10, 0.10]
+**r = [4.1-10.0] Angstrom**
+
+Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
+
+***
+
