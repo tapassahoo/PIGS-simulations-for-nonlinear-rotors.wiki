@@ -179,7 +179,10 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 
 ***
 
-4. ### Simulations for N=2 at fixed beta = 0.1 K-1
+4. ### Simulations for N=2 for tau convergence test
+
+    A. at fixed beta = 0.1 K-1
+
 **A set of nearest neighbouring distances -**
 
 * `r = [2.4 - 4.0 in increment 0.1] Angstrom `
