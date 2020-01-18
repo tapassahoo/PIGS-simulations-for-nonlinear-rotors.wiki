@@ -181,7 +181,7 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 
 ## 4. List of simulations for 2-_p_-H2O
 
-### 4. 1. Convergence test of tau (Energy vs tau) at fixed beta = 0.1 K-1
+### 4. 1. Energy vs tau at fixed beta = 0.1 K-1
 
 **A set of nearest neighbouring distances -**
 
@@ -196,6 +196,8 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 `MC Blocks=10,000`
 
 `MC Pass=100`
+
+Current status: **Completed in graham.computecanada.ca**
 
 ***
 
