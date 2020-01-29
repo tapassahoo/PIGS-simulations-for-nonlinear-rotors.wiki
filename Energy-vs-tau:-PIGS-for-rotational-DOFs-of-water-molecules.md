@@ -271,7 +271,7 @@ Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results ar
 
 Current status: **Completed in feynman.uwaterloo.ca**
 
-`/work/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* `
+`/work/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**Angstrom-beta0.2Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
