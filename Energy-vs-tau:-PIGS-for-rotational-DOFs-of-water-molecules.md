@@ -263,15 +263,15 @@ Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results ar
 
 * `r = [8.0 - 10.0 in increment 0.1] Angstrom `
  
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
 
 `MC Blocks=10,000`
 
 `MC Pass=100`
 
-Current status: **Completed in feynman.uwaterloo.ca**
+Current status: **Completed in graham.computecanada.ca**
 
-`/work/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**Angstrom-beta0.2Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* `
+`/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**Angstrom-beta0.2Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
