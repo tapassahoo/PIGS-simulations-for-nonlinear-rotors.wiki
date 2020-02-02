@@ -115,6 +115,8 @@ Analysis incomplete: Skipped data from the begining - 0, 10000, 15000. Final res
 
 `MC Pass=100`
 
+Current status: **Running in graham.computecanada.ca**
+
 ***
 
 `/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks10000-Passes100-System11-p-H2O-e0vsbeads* `
