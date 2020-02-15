@@ -60,27 +60,26 @@ Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results ar
 
 ### 1. 2. Energy vs tau at fixed beta = 0.2 K-1
 
-**A set of nearest neighbouring distances -**
+**Initial configuration**
 
-* `r = [8.0 - 10.0 in increment 0.1] Angstrom `
+* ` Lattice spacing is 2.8 Angstrom `
  
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
 
 `MC Blocks=40,000`
 
 `MC Pass=200`
 
-Current status: **Completed in graham.computecanada.ca**
+Current status: **Completed in feynman.uwaterloo.ca**
 
-`/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**Angstrom-beta0.2Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* `
+`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt2.8Angstrom-beta0.2Kinv-Blocks40000-Passes200-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-* self.step_trans = [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1]
+* self.step_trans = [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1 ]
 * self.step       = [0.1, 0.1, 0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12]
-* self.level      = [1,1,1,1,2,2,2,2,2,3]
+* self.level      = [  1,   1,    1,   1,   2,   2,   2,   2,   2,   3]
 
-
-Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
+Analysis incomplete: Skipped data from the beginning - 0, 20000, 30000, 35000. Final results are shown for preskip 0.
 
 ***
