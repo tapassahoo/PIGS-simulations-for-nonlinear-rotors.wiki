@@ -8,53 +8,35 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 **Expectation values are estimated at the last MC Pass in MC simulations.**
 
-Data stored in **graham.computecanada.ca**
-
-Current status: **Running**
-
 ***
-
 
 ## 1. List of simulations for 2-_p_-H2O
 
 ### 1. 1. Energy vs tau at fixed beta = 0.1 K-1
 
-**A set of nearest neighbouring distances -**
+**Initial configuration**
 
-* `r = [2.4 - 4.0 in increment 0.1] Angstrom `
+* ` Lattice spacing is 2.8 Angstrom `
  
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 250, 300, 350, 400] `
-
-* `r = [4.1 - 10.0 in increment 0.1] Angstrom `
- 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
 
 `MC Blocks=40,000`
 
 `MC Pass=200`
 
-Current status: **Completed in graham.computecanada.ca**
+Data stored in **feynman.uwaterloo.ca**
 
-`/scratch/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt**r**EAngstrom-beta0.1Kinv-Blocks40000-Passes200-System2-p-H2O-e0vsbeads* `
+Current status: **running**
+
+`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt2.8Angstrom-beta0.2Kinv-Blocks40000-Passes200-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-* self.step=[0.13,0.13,0.13,0.13,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05]
-**r = [2.4-2.5] Angstrom**
+* self.step_trans = [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1 ]
+* self.step       = [0.1, 0.1, 0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12]
+* self.level      = [  1,   1,    1,   1,   2,   2,   2,   2,   2,   3]
 
-* self.step=[0.17,0.16,0.15,0.14,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05]
-**r = [2.6-3.0] Angstrom**
-
-* self.step=[0.2,0.18,0.16,0.15,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
-**r = [3.1-3.4] Angstrom**
-
-* self.step=[0.3,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
-**r = [3.5-4.0] Angstrom**
-
-* self.step=[0.4,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
-**r = [4.1-10.0] Angstrom**
-
-Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
+Analysis incomplete: Skipped data from the beginning - 0, 20000, 30000, 35000. Final results are shown for preskip 0.
 
 ***
 
@@ -70,7 +52,9 @@ Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results ar
 
 `MC Pass=200`
 
-Current status: **Completed in feynman.uwaterloo.ca**
+Data stored in **feynman.uwaterloo.ca**
+
+Current status: **running**
 
 `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt2.8Angstrom-beta0.2Kinv-Blocks40000-Passes200-System2-p-H2O-e0vsbeads* `
 
