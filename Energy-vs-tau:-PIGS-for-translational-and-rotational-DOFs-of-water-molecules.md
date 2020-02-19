@@ -14,7 +14,7 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 ### 1. 1. Energy vs tau at fixed beta = 0.1 K-1
 
-**Initial configurations**
+#### 1. 1. 1**Initial configurations**
 
 * ` Lattice spacing are 2.8 and 3.0 Angstrom `
  
