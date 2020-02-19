@@ -18,7 +18,7 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 * ` Lattice spacing is 3.0 Angstrom `
  
-`P = [4, 6, 8, 10, 14, 20, 30, 40, 60, 70, 80, 90, 100] `
+`P = [4, 6, 8, 10, 14, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
 
 `MC Blocks=10,000`
 
@@ -32,10 +32,10 @@ Current status: **Completed**
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-* self.step_trans = [0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15]
-* self.step       = [0.15,0.15,0.15,0.12,0.12,0.12,0.12,0.12,0.12,0.12]
-* self.level      = [   1,   2,   2,   2,   2,   3,   3,   3,   3,   3]
+* self.step_trans = [2.0, 0.6, 0.5, 0.5, 0.4, 0.4, 0.3, 0.2, 0.2, 0.2, 0.2, 0.15, 0.12, 0.12]
+* self.step       = [0.1 for i in range(20)]
+* self.level      = [1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
 
-Analysis incomplete: Skipped data from the beginning - 0, 20000, 30000, 35000. 
+Analysis incomplete: Skipped data from the beginning - 0, 5000. 
 
 ***
