@@ -67,3 +67,32 @@ Current status: **running**
 Analysis incomplete: Skipped data from the beginning - 0, 20000, 30000, 35000. Final results are shown for preskip 0.
 
 ***
+
+### 1. 3. Energy vs tau at fixed beta = 0.05 K-1
+
+**Initial configuration**
+
+* ` Lattice spacing is 6.0 Angstrom `
+ 
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
+
+`MC Blocks=10,000`
+
+`MC Pass=500`
+
+Data stored in **feynman.uwaterloo.ca**
+
+Current status: **running**
+
+`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt2.8Angstrom-beta0.2Kinv-Blocks40000-Passes200-System2-p-H2O-e0vsbeads* `
+
+**self.step in inputFile.py is a list of MC step size for angular DOFs.**
+
+* self.step_trans = [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1 ]
+* self.step       = [0.1, 0.1, 0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12]
+* self.level      = [  1,   1,    1,   1,   2,   2,   2,   2,   2,   3]
+
+Analysis incomplete: Skipped data from the beginning - 0, 20000, 30000, 35000. Final results are shown for preskip 0.
+
+***
+
