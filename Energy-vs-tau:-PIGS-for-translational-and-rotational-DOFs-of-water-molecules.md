@@ -84,15 +84,15 @@ Data stored in **feynman.uwaterloo.ca**
 
 Current status: **running**
 
-`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt2.8Angstrom-beta0.2Kinv-Blocks40000-Passes200-System2-p-H2O-e0vsbeads* `
+`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-* self.step_trans = [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1 ]
-* self.step       = [0.1, 0.1, 0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12]
-* self.level      = [  1,   1,    1,   1,   2,   2,   2,   2,   2,   3]
+* self.step_trans = [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2]
+* self.step       = [0.15, 0.15, 0.15, 0.12, 0.1, 0.1, 0.08, 0.08, 0.08, 0.08, 0.06, 0.06, 0.06, 0.06, 0.06]
+* self.level      = [2,2,3,3,3,3,4,4,4,4,5,5,5,5,5]
 
-Analysis incomplete: Skipped data from the beginning - 0, 20000, 30000, 35000. Final results are shown for preskip 0.
+Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
 
 ***
 
