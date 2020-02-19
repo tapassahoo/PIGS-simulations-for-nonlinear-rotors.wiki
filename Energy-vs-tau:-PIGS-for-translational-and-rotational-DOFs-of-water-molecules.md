@@ -14,7 +14,7 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 ### 1. 1. Energy vs tau at fixed beta = 0.1 K-1
 
-#### 1. 1. 1**Initial configurations**
+#### 1. 1. 1 **Initial configurations**
 
 * ` Lattice spacing are 2.8 and 3.0 Angstrom `
  
@@ -37,6 +37,30 @@ Current status: **Completed**
 * self.level      = [   1,   2,   2,   2,   2,   3,   3,   3,   3,   3]
 
 Analysis incomplete: Skipped data from the beginning - 0, 20000, 30000, 35000. 
+
+#### 1. 1. 2 **Initial configurations**
+
+* ` Lattice spacing are 10.0 Angstrom `
+ 
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
+
+`MC Blocks=10,000`
+
+`MC Pass=200`
+
+Data stored in **feynman.uwaterloo.ca**
+
+Current status: **Completed**
+
+`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt10.0Angstrom-beta0.1Kinv-Blocks10000-Passes200-System2-p-H2O-e0vsbeads* `
+
+**self.step in inputFile.py is a list of MC step size for angular DOFs.**
+
+* self.step_trans = [0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15]
+* self.step       = [0.15,0.15,0.15,0.12,0.12,0.12,0.12,0.12,0.12,0.12]
+* self.level      = [   1,   2,   2,   2,   2,   3,   3,   3,   3,   3]
+
+Analysis incomplete: Skipped data from the beginning - 0, 5000. It can be published.
 
 ***
 
