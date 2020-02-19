@@ -8,30 +8,34 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 **Expectation values are estimated at the last MC Pass in MC simulations.**
 
-Data stored in **graham.computecanada.ca**
-
-Current status: **Completed**
-
 ***
 
-1. ### Simulations for N=11 at fixed tau = 0.001 K-1
-**A set of nearest neighbouring distances -**
+## 1. List of simulations for 2-_p_-H2O
 
-`r = [2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0] Angstrom `
+### 1. 1. Energy vs beta at fixed tau = 0.001 K-1
+
+**Initial configuration**
+
+* ` Lattice spacing is 3.0 Angstrom `
  
-`P = [4, 6, 8, 10, 12, 14, 16, 18, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
+`P = [4, 6, 8, 10, 14, 20, 30, 40, 60, 70, 80, 90, 100] `
 
 `MC Blocks=10,000`
 
-`MC Pass=100`
+`MC Pass=200`
 
-***
+Data stored in **feynman.uwaterloo.ca**
 
-`/scratch/tapas/nonlinear-rotors/PIGS-TIP4P-2005-RotDOFs-RptrVALUEAngstrom-tau0.001Kinv-Blocks10000-Passes100-System11-p-H2O-e0vsbeads* `
+Current status: **Completed**
 
+`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt3.0Angstrom-tau0.001Kinv-Blocks10000-Passes200-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-self.step = [0.1 for i in range(100)]
+* self.step_trans = [0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15]
+* self.step       = [0.15,0.15,0.15,0.12,0.12,0.12,0.12,0.12,0.12,0.12]
+* self.level      = [   1,   2,   2,   2,   2,   3,   3,   3,   3,   3]
 
-_Final results are produced by skipping 0 and 5000 data points from the beginning. Final results have been published by excluding 5000 data points from the begining._
+Analysis incomplete: Skipped data from the beginning - 0, 20000, 30000, 35000. 
+
+***
