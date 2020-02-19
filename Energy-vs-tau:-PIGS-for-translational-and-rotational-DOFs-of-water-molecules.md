@@ -28,7 +28,7 @@ Data stored in **feynman.uwaterloo.ca**
 
 Current status: **Completed**
 
-`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt2.8Angstrom-beta0.1Kinv-Blocks40000-Passes200-System2-p-H2O-e0vsbeads* `
+`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks40000-Passes200-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
