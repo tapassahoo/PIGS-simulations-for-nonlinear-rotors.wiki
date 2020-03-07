@@ -28,6 +28,10 @@ Current status: **Running**
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-self.step = [0.05 for i in range(100)]
+self.step_trans1= [1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0]
+self.level1     = [  1,  1,  2,  2,  2,  2,  2,  2,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3,  3]
+self.step_trans = [0.8,0.8,0.5,0.5,0.4,0.4,0.4,0.4,0.4,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3]
+self.level      = [  1,  2,  2,  3,  3,  3,  3,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4,  4]
+                self.step       = [0.2,0.2,0.15,0.15,0.12,0.12,0.12,0.10,0.08,0.08,0.08,0.08,0.08,0.08,0.08,0.04]
 
 _Final results are produced by skipping 0 and 50000 data points from the beginning. Final results have been published by excluding 50000 data points from the begining._
