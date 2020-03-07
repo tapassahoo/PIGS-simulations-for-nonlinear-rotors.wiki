@@ -1,15 +1,15 @@
-Rotational constants used for a CH3F molecule are given below 
+Rotational constants of a CH3F molecule are given as  
 
 ``A = 5.1820 cm-1``
 ``B = 0.851794 cm-1``
 
-We have performed the simulations on **pesch3fph2-180.pot** model potential. 
+We are carrying out the simulations on **pesch3fph2-180.pot** model potential. 
 
-**Expectation values are estimated at the last MC Pass in MC simulations.**
+**Expectation values are estimated at the last MC Pass per each block.**
 
-Data stored in **feynman.uwaterloo.ca**
+Data are stored in **feynman.uwaterloo.ca**
 
-Current status: **Completed**
+Current status: **Running**
 
 ***
 
