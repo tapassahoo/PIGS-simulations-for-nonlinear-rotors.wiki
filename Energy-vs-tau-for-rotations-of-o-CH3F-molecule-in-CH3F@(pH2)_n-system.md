@@ -13,16 +13,13 @@ Current status: **Running**
 
 ***
 
-1. ### Simulations for N=1 at fixed beta = 0.1 K-1
-**A set of nearest neighbouring distances -**
+1. ### Simulations for n=1 at fixed beta = 0.5 inverse Kelvin
 
-`r = 3.7 Angstrom `
- 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 250, 300, 350, 400] `
 
-`MC Blocks=200,000`
+`MC Blocks=10,000`
 
-`MC Pass=200`
+`MC Pass=500`
 
 ***
 
