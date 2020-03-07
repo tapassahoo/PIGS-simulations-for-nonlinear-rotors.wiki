@@ -23,7 +23,7 @@ Current status: **Running**
 
 ***
 
-`/work/tapas/symmetric-top/PIGS-RotDOFs-Rpt3.7Angstrom-beta0.1Kinv-Blocks200000-Passes200-System1-o-CH3F-e0vsbeads* `
+`/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.5Kinv-Blocks10000-Passes500-System1-o-CH3F-1-H2-e0vsbeads* `
 
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
