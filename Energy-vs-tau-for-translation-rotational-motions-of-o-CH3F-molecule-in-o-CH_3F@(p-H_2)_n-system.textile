@@ -75,7 +75,7 @@ Current status: **Running**
 
 * self.step_rot_CH3F= [0.2,0.15,0.12,0.10,0.10,0.10,0.08,0.07,0.06,0.06,0.06,0.05,0.04,0.04,0.04,0.04]
 
-_Final results are estimated by skipping 0 and 5000 data points from the beginning. _
+_Final results are estimated by skipping 0 and 5000 data points from the beginning._
 
 ***
 
