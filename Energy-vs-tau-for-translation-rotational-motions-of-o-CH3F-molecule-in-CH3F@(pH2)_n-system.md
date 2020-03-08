@@ -7,24 +7,27 @@ We are carrying out the simulations on **pesch3fph2-180.pot** model potential.
 
 **Expectation values are estimated at the last MC Pass per each block.**
 
-Data are stored in **feynman.uwaterloo.ca**
-
-Current status: **Running**
-
 ***
 
-1. ### Simulations for n=1 at fixed beta = 0.5 inverse Kelvin
+## 1. List of simulations for CH3F-p_H2
 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 250, 300, 350, 400] `
+### 1. 1. Energy vs tau at fixed beta = 0.5 K^-1
+
+#### 1. 1. 1 **Initial configuration**
+
+* ` Distance between the two COM is 6.0 Angstrom `
+ 
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
 
 `MC Blocks=10,000`
 
 `MC Pass=500`
 
-***
+Data stored in **feynman.uwaterloo.ca**
+
+Current status: **Completed**
 
 `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.5Kinv-Blocks10000-Passes500-System1-o-CH3F-1-H2-e0vsbeads* `
-
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
