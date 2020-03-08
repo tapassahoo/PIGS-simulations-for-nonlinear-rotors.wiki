@@ -1,4 +1,4 @@
-Rotational constants of a CH3F molecule are given as  
+``Rotational constants of a CH3F molecule are given as  
 
 ``A = 5.1820 cm-1``
 ``B = 0.851794 cm-1``
