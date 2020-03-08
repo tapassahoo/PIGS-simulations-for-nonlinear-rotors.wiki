@@ -9,7 +9,7 @@ We are carrying out the simulations on **pesch3fph2-180.pot** model potential.
 
 ***
 
-## 1. List of simulations for CH3F-p_H2
+## 1. List of simulations for o-CH3F@p-H2
 
 ### 1. 1. Energy vs tau at fixed beta = 0.5 K^-1
 
@@ -41,8 +41,7 @@ Current status: **Completed**
 
 * self.step_rot_CH3F= [0.2,0.2,0.15,0.15,0.12,0.12,0.12,0.10,0.08,0.08,0.08,0.08,0.08,0.08,0.08,0.04]
 
-_Final results are produced by skipping 0 and 50000 data points from the beginning. Final results have been published by excluding 50000 data points from the begining._
-
+_Final results are estimated by skipping 0 and 5000 data points from the beginning._
 
 ***
 
@@ -60,7 +59,7 @@ _Final results are produced by skipping 0 and 50000 data points from the beginni
 
 Data stored in **feynman.uwaterloo.ca**
 
-Current status: **Completed**
+Current status: **Running**
 
 `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.25Kinv-Blocks10000-Passes500-System1-o-CH3F-1-H2-e0vsbeads* `
 
@@ -76,7 +75,7 @@ Current status: **Completed**
 
 * self.step_rot_CH3F= [0.2,0.15,0.12,0.10,0.10,0.10,0.08,0.07,0.06,0.06,0.06,0.05,0.04,0.04,0.04,0.04]
 
-_Final results are produced by skipping 0 and 50000 data points from the beginning. Final results have been published by excluding 50000 data points from the begining._
+_Final results are estimated by skipping 0 and 5000 data points from the beginning. _
 
 ***
 
