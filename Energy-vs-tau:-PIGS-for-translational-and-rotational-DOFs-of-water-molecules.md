@@ -34,6 +34,8 @@ In the above simulations, I have performed 1) MolecularMove; 2) Bisection move. 
 
 * `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
 
+Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move for the end beads. It gives correct number.
+
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
 * self.step_trans = [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2]
