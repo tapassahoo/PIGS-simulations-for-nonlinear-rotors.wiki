@@ -16,17 +16,17 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 **Initial configuration**
 
-* ` Lattice spacing is 3.0 Angstrom `
+* ` Lattice spacing is 6.0 Angstrom `
  
 `P = [4, 6, 8, 10, 14, 20, 30, 40, 50, 60, 70, 80, 90, 100] `
 
 `MC Blocks=10,000`
 
-`MC Pass=200`
+`MC Pass=500`
 
 Data stored in **feynman.uwaterloo.ca**
 
-Current status: **Completed**
+Current status: **Running**
 
 * `/work/tapas/nonlinear-rotors/PIGS-COM-and-Bisection-moves-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* ` 
 
