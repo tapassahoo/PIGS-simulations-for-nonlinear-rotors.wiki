@@ -30,6 +30,8 @@ Current status: **Running**
 
 * `/work/tapas/nonlinear-rotors/PIGS-COM-and-Bisection-moves-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeadsPIMC* `
 
+In the above simulations, I have performed 1) MolecularMove; 2) Bisection move. So the end beads are not updated.
+
 * `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
