@@ -38,7 +38,7 @@ Note - The simulation for the bead 161 is diverged.
 
 Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (position vector generated from the uniform random distribution) for the end beads. It gives correct number.
 
-Note - The simulations for the beads 121 and 161 are diverged.
+Note - The simulations for the beads 121 and 181 are diverged.
 
 * `/work/tapas/nonlinear-rotors/PIGS-COM-Bisection-Norm-moves-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
 
@@ -50,7 +50,7 @@ In this case, I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive
 * self.step       = [0.15, 0.15, 0.15, 0.12, 0.1, 0.1, 0.08, 0.08, 0.08, 0.08, 0.06, 0.06, 0.06, 0.06, 0.06]
 * self.level      = [2,2,3,3,3,3,4,4,4,4,5,5,5,5,5]
 
-Analysis incomplete: Skipped data from the beginning - 0, 5000, 7000, 8000. Final results are shown for preskip 0. Note - simulation for the beads 161 diverged.
+Analysis incomplete: Skipped data from the beginning - 0, 5000, 7000, 8000. Final results are shown for preskip 0. 
 
 ***
 
