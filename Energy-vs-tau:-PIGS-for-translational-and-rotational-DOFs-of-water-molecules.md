@@ -30,11 +30,19 @@ Current status: **Running**
 
 * `/work/tapas/nonlinear-rotors/PIGS-COM-and-Bisection-moves-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeadsPIMC* `
 
-In the above simulations, I have performed 1) MolecularMove; 2) Bisection move. So the end beads are not updated.
+Here the translational beads are updated by 1) MolecularMove for Centre of mass; 2) Bisection algorithm that is applicable for the central beads. This is wrong.
+
+Note - The simulation for the bead 161 is diverged.
 
 * `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
 
-Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move for the end beads. It gives correct number.
+Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (position vector generated from the uniform random distribution) for the end beads. It gives correct number.
+
+Note - The simulations for the beads 121 and 161 are diverged.
+
+* `/work/tapas/nonlinear-rotors/PIGS-COM-Bisection-Norm-moves-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
+
+In this case, I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (rnorm() is used to generate positions randomly) for the end beads. I prefer this one for the publication.
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
@@ -42,7 +50,7 @@ Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move for
 * self.step       = [0.15, 0.15, 0.15, 0.12, 0.1, 0.1, 0.08, 0.08, 0.08, 0.08, 0.06, 0.06, 0.06, 0.06, 0.06]
 * self.level      = [2,2,3,3,3,3,4,4,4,4,5,5,5,5,5]
 
-Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0. Note - simulation for the beads 161 diverged.
+Analysis incomplete: Skipped data from the beginning - 0, 5000, 7000, 8000. Final results are shown for preskip 0. Note - simulation for the beads 161 diverged.
 
 ***
 
