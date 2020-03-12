@@ -26,7 +26,7 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 Data stored in **feynman.uwaterloo.ca**
 
-Current status: **Running**
+Current status: **Completed**
 
 * `/work/tapas/nonlinear-rotors/PIGS-COM-and-Bisection-moves-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* ` 
 
@@ -42,6 +42,6 @@ Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move for
 * self.step       = [0.1 for i in range(20)]
 * self.level      = [1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
 
-Analysis incomplete: Skipped data from the beginning - 0, 5000. 
+Analysis incomplete: Skipped data from the beginning - 0, 5000, 7000, 8000. 
 
 ***
