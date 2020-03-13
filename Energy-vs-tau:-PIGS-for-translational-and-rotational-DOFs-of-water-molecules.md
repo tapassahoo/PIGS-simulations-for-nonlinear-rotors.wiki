@@ -26,8 +26,6 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 Data stored in **feynman.uwaterloo.ca**
 
-
-
 * `/work/tapas/nonlinear-rotors/PIGS-COM-and-Bisection-moves-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeadsPIMC* `
 
 Here the translational beads are updated by 1) MolecularMove for Centre of mass; 2) Bisection algorithm that is applicable for the central beads. This is wrong.
