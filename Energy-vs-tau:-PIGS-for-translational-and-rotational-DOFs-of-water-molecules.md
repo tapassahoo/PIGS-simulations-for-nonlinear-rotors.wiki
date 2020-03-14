@@ -46,7 +46,9 @@ Current status: **Completed**
 
 In this case, I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (rnorm() is used to generate positions randomly) for the end beads. I prefer this one for the publication.
 
-Current status: **Running**
+Note - The simulations for the bead 181 is diverged.
+
+Current status: **Running 201**
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
