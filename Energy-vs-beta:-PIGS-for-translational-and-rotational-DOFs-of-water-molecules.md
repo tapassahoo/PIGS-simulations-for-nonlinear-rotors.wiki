@@ -34,11 +34,11 @@ In the above simulations, I have performed 1) MolecularMove; 2) Bisection move. 
 
 * `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
 
-Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move for the end beads. It gives correct number.
+Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (using uniform distribution) for the end beads. It gives correct number.
 
 * `/work/tapas/nonlinear-rotors/PIGS-COM-Bisection-Norm-moves-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
 
-Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (using norm()) for the end beads. I prefer it for the publication.
+Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (using rnorm()) for the end beads. I prefer it for the publication.
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
