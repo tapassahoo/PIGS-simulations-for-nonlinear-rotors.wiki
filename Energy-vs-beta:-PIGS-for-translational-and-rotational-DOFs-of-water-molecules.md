@@ -50,7 +50,7 @@ Analysis incomplete: Skipped data from the beginning - 0, 5000, 7000, 8000.
 
 ***
 
-## 1. List of simulations for 2-_p_-H2O: TIP4P/2005 and experimental A, B, C rotational constants.
+## 2. List of simulations for 2-_p_-H2O: q-TIP4P/F and experimental A, B, C rotational constants.
 
 Rotational constants used for a water molecule are given below 
 
@@ -58,13 +58,13 @@ Rotational constants used for a water molecule are given below
 ``B = 14.512 cm-1``
 ``C = 9.285 cm-1``
 
-We have performed the simulations on **TIP4P/2005** model potential. In our code we use calling_tip4p_2005.f subroutine.
+We have performed the simulations on **q-TIP4P/F** model potential. In our code we use calling_qtip4pf_rigid.f subroutine.
 
 **Expectation values are estimated at the last MC Pass in MC simulations.**
 
 ***
 
-### 1. 1. Energy vs beta at fixed tau = 0.001 K-1
+### 2. 1. Energy vs beta at fixed tau = 0.001 K-1
 
 **Initial configuration**
 
@@ -78,17 +78,9 @@ We have performed the simulations on **TIP4P/2005** model potential. In our code
 
 Data stored in **feynman.uwaterloo.ca**
 
-Current status: **Completed**
+Current status: **Running**
 
-* `/work/tapas/nonlinear-rotors/PIGS-COM-and-Bisection-moves-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* ` 
-
-In the above simulations, I have performed 1) MolecularMove; 2) Bisection move. So the end beads are not updated. 
-
-* `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
-
-Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (using uniform distribution) for the end beads. It gives correct number.
-
-* `/work/tapas/nonlinear-rotors/PIGS-COM-Bisection-Norm-moves-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
+* `/work/tapas/nonlinear-rotors/PIGS-qTIP4PF-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* ` 
 
 Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (using rnorm()) for the end beads. I prefer it for the publication.
 
