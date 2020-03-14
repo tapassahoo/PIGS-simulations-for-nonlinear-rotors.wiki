@@ -32,7 +32,7 @@ Here the translational beads are updated by 1) MolecularMove for Centre of mass;
 
 Note - The simulation for the bead 161 is diverged.
 
-Current status: **Running**
+Current status: **Completed**
 
 * `/work/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* `
 
