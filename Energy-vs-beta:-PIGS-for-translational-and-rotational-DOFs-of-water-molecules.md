@@ -78,7 +78,7 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 Data stored in **feynman.uwaterloo.ca**
 
-Current status: **Running**
+Current status: **Completed**
 
 * `/work/tapas/nonlinear-rotors/PIGS-qTIP4PF-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* ` 
 
