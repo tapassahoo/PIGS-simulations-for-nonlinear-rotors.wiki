@@ -6,7 +6,7 @@ Rotational constants used for a water molecule are given below
 ``B = 14.512 cm-1``
 ``C = 9.285 cm-1``
 
-We have performed the simulations on **TIP4P/2005** model potential. In our code we use calling_tip4p_2005.f subroutine.
+We have performed the simulations on **TIP4P/2005** model potential. In our code we use **caleng_tip4p_2005.f** subroutine.
 
 **Expectation values are estimated at the last MC Pass in MC simulations.**
 
@@ -58,7 +58,7 @@ Rotational constants used for a water molecule are given below
 ``B = 14.512 cm-1``
 ``C = 9.285 cm-1``
 
-We have performed the simulations on **q-TIP4P/F** model potential. In our code we use calling_qtip4pf_rigid.f subroutine.
+We have performed the simulations on **q-TIP4P/F** model potential. In our code we use **caleng_qtip4p_rigid.f** subroutine.
 
 **Expectation values are estimated at the last MC Pass in MC simulations.**
 
@@ -102,7 +102,7 @@ Rotational constants used for a water molecule are given below
 ``B = 14.512 cm-1``
 ``C = 9.285 cm-1``
 
-We have performed the simulations on **q-SPC/Fw** model potential. In our code we use calling_qspcfw_rigid.f subroutine.
+We have performed the simulations on **q-SPC/Fw** model potential. In our code we use **caleng_qspcfw_rigid.f** subroutine.
 
 **Expectation values are estimated at the last MC Pass in MC simulations.**
 
