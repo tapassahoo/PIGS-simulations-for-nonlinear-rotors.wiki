@@ -122,7 +122,7 @@ We have performed the simulations on **q-SPC/Fw** model potential. In our code w
 
 Data stored in **feynman.uwaterloo.ca**
 
-Current status: **Running**
+Current status: **Completed**
 
 * `/work/tapas/nonlinear-rotors/PIGS-qspcfw-TransAndRotDOFs-Rpt6.0Angstrom-tau0.001Kinv-Blocks10000-Passes500-System2-p-H2O-e0vsbeads* ` 
 
