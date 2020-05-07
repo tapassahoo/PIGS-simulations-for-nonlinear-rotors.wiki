@@ -4,8 +4,6 @@ Rotational constants used for a water molecule are given below
 ``B = 14.512 cm-1``
 ``C = 9.285 cm-1``
 
-We have performed the simulations on **TIP4P/2005** model potential. In our code we use calling_tip4p_2005.f subroutine.
-
 **Expectation values are estimated at the last MC Pass in MC simulations.**
 
 Data stored in **graham.computecanada.ca**
@@ -39,7 +37,7 @@ self.step = [0.1 for i in range(100)]
 
 _Final results are produced by skipping 0 and 5000 data points from the beginning. Final results have been published by excluding 5000 data points from the begining._
 
-2. ### Simulations for N=11 at fixed tau = 0.002 K-1
+2. ### Simulations for N=2 at fixed tau = 0.002 K-1
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
 
