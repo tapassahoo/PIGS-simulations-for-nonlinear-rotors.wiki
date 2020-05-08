@@ -339,8 +339,6 @@ Current status: **Running**
 
 **A set of nearest neighbouring distances -**
 
-* `r = [4.0 - 5.0 in increment 0.1] Angstrom `
-
 * `r = [5.0 - 10.0 in increment 0.2] Angstrom `
 
 `P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
