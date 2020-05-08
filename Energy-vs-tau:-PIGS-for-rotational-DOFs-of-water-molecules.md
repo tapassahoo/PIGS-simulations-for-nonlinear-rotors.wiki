@@ -290,23 +290,21 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 ### 3. 1. Energy vs tau at fixed beta = 0.1 K-1
 
+Current status: **Running**
+
 **A set of nearest neighbouring distances -**
 
-* `r = [2.4 - 4.0 in increment 0.1] Angstrom `
- 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200, 250, 300, 350, 400] `
+* `r = [4.0 - 5.0 in increment 0.1] Angstrom `
 
 * `r = [5.0 - 10.0 in increment 0.2] Angstrom `
 
-* `r = [4.0 - 5.0 in increment 0.1] Angstrom `
- 
 `P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
 
 `MC Blocks=20,000`
 
 `MC Pass=200`
 
-Current status: **Completed in graham.computecanada.ca**
+Current status: **Running**
 
 `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads81* `
 
@@ -330,30 +328,4 @@ Current status: **Completed in graham.computecanada.ca**
 Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
 
 ***
-
-### 4. 2. Energy vs tau at fixed beta = 0.2 K-1
-
-**A set of nearest neighbouring distances -**
-
-* `r = [8.0 - 10.0 in increment 0.1] Angstrom `
- 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
-
-`MC Blocks=10,000`
-
-`MC Pass=100`
-
-Current status: **Completed in graham.computecanada.ca**
-
-`/scratch/tapas/nonlinear-rotors/PIGS-RotDOFs-Rpt**r**Angstrom-beta0.2Kinv-Blocks10000-Passes100-System2-p-H2O-e0vsbeads* `
-
-**self.step in inputFile.py is a list of MC step size for angular DOFs.**
-
-* self.step=[2.0, 0.4, 0.3, 0.25, 0.20, 0.20, 0.18, 0.15, 0.15, 0.15, 0.14, 0.12, 0.10, 0.10, 0.10]
-**r = [8.0-10.0] Angstrom**
-
-Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
-
-***
-
 
