@@ -43,7 +43,7 @@ _Final results are produced by skipping 0 and 5000 data points from the beginnin
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
 
-Current status: Running
+Current status: **Running**
 
 **A set of nearest neighbouring distances -**
 
@@ -69,7 +69,7 @@ _Final results are produced by skipping 0 and 5000 data points from the beginnin
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
 
-Current status: Running
+Current status: **Running**
 
 **A set of nearest neighbouring distances -**
 
