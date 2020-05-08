@@ -43,6 +43,8 @@ _Final results are produced by skipping 0 and 5000 data points from the beginnin
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
 
+Current status: Running
+
 **A set of nearest neighbouring distances -**
 
 `r = [3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0] Angstrom `
@@ -53,9 +55,7 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 `MC Pass=200`
 
-
 `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-tau0.002Kinv-Blocks20000-Passes200-System11-p-H2O-e0vsbeads* `
-
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
@@ -69,6 +69,8 @@ _Final results are produced by skipping 0 and 5000 data points from the beginnin
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
 
+Current status: Running
+
 **A set of nearest neighbouring distances -**
 
 `r = [3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0] Angstrom `
@@ -79,9 +81,7 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 `MC Pass=200`
 
-
 `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-tau0.002Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* `
-
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
