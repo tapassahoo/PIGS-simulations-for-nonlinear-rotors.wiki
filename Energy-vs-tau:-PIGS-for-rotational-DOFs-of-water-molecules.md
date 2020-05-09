@@ -294,7 +294,7 @@ Current status: **Running**
 
 **A set of nearest neighbouring distances -**
 
-* `r = [4.0 - 5.0 in increment 0.1] Angstrom `
+* `r = [2.7 - 5.0 in increment 0.1] Angstrom `
 
 * `r = [5.0 - 10.0 in increment 0.2] Angstrom `
 
@@ -306,7 +306,7 @@ Current status: **Running**
 
 Current status: **Running**
 
-`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads81* `
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
@@ -325,7 +325,7 @@ Current status: **Running**
 * self.step=[0.4,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
 **r = [4.1-10.0] Angstrom**
 
-Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
+Analysis incomplete: Skipped data from the beginning - 0, 10000, 15000. Final results are shown for preskip 0.
 
 ***
 
