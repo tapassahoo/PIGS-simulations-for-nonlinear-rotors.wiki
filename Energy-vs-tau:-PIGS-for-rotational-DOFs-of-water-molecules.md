@@ -292,6 +292,8 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 Current status: **Running**
 
+The jobs for `r = [4.5-4.9] Angstrom` are done.
+
 **A set of nearest neighbouring distances -**
 
 * `r = [2.7 - 5.0 in increment 0.1] Angstrom `
