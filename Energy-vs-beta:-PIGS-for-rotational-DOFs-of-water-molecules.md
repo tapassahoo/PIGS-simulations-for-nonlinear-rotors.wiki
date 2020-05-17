@@ -67,9 +67,9 @@ _Final results are produced by skipping 0 and 5000 data points from the beginnin
 
 3. ### Simulations for N=2 at fixed tau = 0.002 K-1
 
-We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
+We have performed the simulations on **q-TIP4P/F** model potential. Here we use **caleng_qtip4p_rigid.f** subroutine.
 
-Current status: **Running**
+Current status: **Completed**
 
 **A set of nearest neighbouring distances -**
 
@@ -87,4 +87,4 @@ Current status: **Running**
 
 self.step = [0.15 for i in range(100)]
 
-_Final results are produced by skipping 0 and 5000 data points from the beginning. Final results have been published by excluding 5000 data points from the begining._
+_Final results are obtained by skipping 0, 10000, 15000 data points from the beginning. Final results have been published by excluding 0 data points from the begining._
