@@ -290,7 +290,7 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 ### 3. 1. Energy vs tau at fixed beta = 0.1 K-1
 
-Current status: **Running**
+Current status: **Completed**
 
 The jobs for `r = [4.5-4.9] Angstrom` are done.
 
