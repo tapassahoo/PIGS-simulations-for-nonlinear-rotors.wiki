@@ -83,9 +83,8 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 ### 1. 1. Energy vs tau at fixed beta = 0.1 K-1
 
 Current status: **Completed**
-Data stored in **graham.computecanada.ca**
 
-The jobs for `r = [4.5-4.9] Angstrom` are done.
+Data are stored in **graham.computecanada.ca**
 
 **A set of nearest neighbouring distances -**
 
@@ -93,13 +92,11 @@ The jobs for `r = [4.5-4.9] Angstrom` are done.
 
 * `r = [5.0 - 10.0 in increment 0.2] Angstrom `
 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140] `
 
 `MC Blocks=20,000`
 
 `MC Pass=200`
-
-Current status: **Running**
 
 `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
 
@@ -127,7 +124,8 @@ Analysis incomplete: Skipped data from the beginning - 0, 10000, 15000. Final re
 ### 3. 2. Energy vs tau at fixed beta = 0.2 K-1
 
 Current status: **Submitted**
-Data stored in **graham.computecanada.ca**
+
+Data are stored in **cedar.computecanada.ca**
 
 **A set of nearest neighbouring distances -**
 
@@ -138,8 +136,6 @@ Data stored in **graham.computecanada.ca**
 `MC Blocks=20,000`
 
 `MC Pass=200`
-
-Current status: **Running**
 
 `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.2Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
 
@@ -152,14 +148,14 @@ Analysis incomplete: Skipped data from the beginning - 0, 10000, 15000. Final re
 
 ***
 
-## 4. List of simulations for 11-_p_-H2O
+## 2. List of simulations for 11-_p_-H2O
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
 
-
-### 4. 1. Energy vs tau at fixed beta = 0.1 K-1
+### 2. 1. Energy vs tau at fixed beta = 0.1 K-1
 
 Current status: **Running**
+
 Data stored in **graham.computecanada.ca**
 
 **A set of nearest neighbouring distances -**
@@ -168,13 +164,11 @@ Data stored in **graham.computecanada.ca**
 
 * `r = [5.0 - 10.0 in increment 0.2] Angstrom `
 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140] `
 
 `MC Blocks=20,000`
 
 `MC Pass=200`
-
-Current status: **Running**
 
 `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-e0vsbeads81* `
 
