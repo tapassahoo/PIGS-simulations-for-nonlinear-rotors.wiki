@@ -331,9 +331,37 @@ Analysis incomplete: Skipped data from the beginning - 0, 10000, 15000. Final re
 
 ***
 
+### 3. 2. Energy vs tau at fixed beta = 0.2 K-1
+
+Current status: **Submitted**
+
+**A set of nearest neighbouring distances -**
+
+* `r = [7.0 - 10.0 in increment 0.2] Angstrom `
+
+`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140] `
+
+`MC Blocks=20,000`
+
+`MC Pass=200`
+
+Current status: **Running**
+
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
+
+**self.step in inputFile.py is a list of MC step size for angular DOFs.**
+
+* self.step=[0.4,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
+**r = [4.1-10.0] Angstrom**
+
+Analysis incomplete: Skipped data from the beginning - 0, 10000, 15000. Final results are shown for preskip 0.
+
+***
+
 ## 4. List of simulations for 11-_p_-H2O
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
+
 
 ### 4. 1. Energy vs tau at fixed beta = 0.1 K-1
 
