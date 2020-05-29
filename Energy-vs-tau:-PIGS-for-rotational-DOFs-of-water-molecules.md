@@ -82,17 +82,15 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 ### 1. 1. Energy vs tau at fixed beta = 0.1 K-1
 
-Current status: **Completed** for r = [2.7-10.0] Angstrom
-
-Current status: **Submitted** for r = [2.5-2.6] Angstrom
+Current status: **Complete**
 
 Data are stored in **graham.computecanada.ca** for r = [2.7-10.0] Angstrom
 
-Data are stored in **cedar.computecanada.ca** for r = [2.5-2.6] Angstrom
+Data are stored in **cedar.computecanada.ca** for r = [2.5,2.52,2.54,2.56,2.58,2.6,2.62,2.64,2.66,2.68,2.75] Angstrom
 
 **A set of nearest neighbouring distances -**
 
-* `r = [2.5 - 2.6 in increment 0.1] Angstrom `
+* `r = [2.5,2.52,2.54,2.56,2.58,2.6,2.62,2.64,2.66,2.68,2.75] Angstrom `
 
 `P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
 
