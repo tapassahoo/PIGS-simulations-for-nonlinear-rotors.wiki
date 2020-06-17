@@ -106,6 +106,8 @@ Data are stored in **cedar.computecanada.ca** for r = [2.5,2.52,2.54,2.56,2.58,2
 
 `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
 
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks40000-Passes400-System2-p-H2O-e0vsbeads* `
+
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
 * self.step=[0.13,0.13,0.13,0.13,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05]
