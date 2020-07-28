@@ -112,11 +112,11 @@ Data are stored in **graham.computecanada.ca**
 
 `MC Pass=200`
 
-`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-one-rotor-fixed-cost-1-moribs-pimc-RotDOFs-Rpt*Angstrom-tau0.001Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* `
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-one-rotor-fixed-cost-1-moribs-pimc-RotDOFs-Rpt*Angstrom-tau0.002Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* `
 
 **`Euler angles are kept fixed at [phi=0, cos(theta)=-1, chi=0] for the second rotor through out the simulations. `**
 
-`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-one-rotor-fixed-cost1-moribs-pimc-RotDOFs-Rpt*Angstrom-tau0.001Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* ` 
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-one-rotor-fixed-cost1-moribs-pimc-RotDOFs-Rpt*Angstrom-tau0.002Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* ` 
 
 **`Euler angles are kept fixed at [phi=0, cos(theta)=1, chi=0] for the second rotor through out the simulations. `**
 
