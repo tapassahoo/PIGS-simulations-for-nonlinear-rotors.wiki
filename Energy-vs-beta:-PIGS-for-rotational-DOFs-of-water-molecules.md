@@ -122,6 +122,6 @@ Data are stored in **graham.computecanada.ca**
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-self.step = [0.1 for i in range(100)]
+self.step = [0.15 for i in range(100)]
 
 _Final results are obtained by skipping 0, 10000, 15000 data points from the beginning. Final results have been published by excluding 0 data points from the begining._
