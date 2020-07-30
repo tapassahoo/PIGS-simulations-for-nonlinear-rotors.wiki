@@ -264,9 +264,13 @@ Data are stored in **cedar.computecanada.ca** for r = [2.5,2.52,2.54,2.56,2.58,2
 
 `MC Pass=200`
 
-`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-one-rotor-fixed-cost-1-moribs-pimc-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* `
 
-`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks40000-Passes400-System2-p-H2O-e0vsbeads* `
+**`Euler angles are kept fixed at [phi=0, cos(theta)=-1, chi=0] for the second rotor through out the simulations. `**
+
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-one-rotor-fixed-cost1-moribs-pimc-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* ` 
+
+**`Euler angles are kept fixed at [phi=0, cos(theta)=1, chi=0] for the second rotor through out the simulations. `**
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
@@ -305,7 +309,13 @@ Data are stored in **cedar.computecanada.ca**
 
 `MC Pass=200`
 
-`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.2Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-one-rotor-fixed-cost-1-moribs-pimc-RotDOFs-Rpt*Angstrom-beta0.2Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* `
+
+**`Euler angles are kept fixed at [phi=0, cos(theta)=-1, chi=0] for the second rotor through out the simulations. `**
+
+`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-one-rotor-fixed-cost1-moribs-pimc-RotDOFs-Rpt*Angstrom-beta0.2Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeadsPIMC* ` 
+
+**`Euler angles are kept fixed at [phi=0, cos(theta)=1, chi=0] for the second rotor through out the simulations. `**
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
