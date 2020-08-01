@@ -66,7 +66,7 @@ _Final results are obtained by skipping 0, 10000, 15000 data points from the beg
 
 We have performed the simulations on **q-TIP4P/F** model potential. Here we use **caleng_qtip4p_rigid.f** subroutine.
 
-Current status: **Submitted**
+Current status: **Completed**
 
 Data are stored in **graham.computecanada.ca**
 
@@ -98,7 +98,7 @@ _Final results are obtained by skipping 0, 10000, 15000 data points from the beg
 
 We have performed the simulations on **q-TIP4P/F** model potential. Here we use **caleng_qtip4p_rigid.f** subroutine.
 
-Current status: **Submitted**
+Current status: **Completed**
 
 Data are stored in **graham.computecanada.ca**
 
