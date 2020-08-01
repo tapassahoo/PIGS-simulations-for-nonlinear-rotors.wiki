@@ -242,7 +242,7 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 ### 3. 1. Energy vs tau at fixed beta = 0.1 K-1
 
-Current status: **Submitted**
+Current status: **Partially completed**
 
 Data are stored in **graham.computecanada.ca** for r = [2.7-10.0] Angstrom
 
@@ -295,7 +295,7 @@ Analysis incomplete: Skipped data from the beginning - 0, 10000, 15000. Final re
 
 ### 3. 2. Energy vs tau at fixed beta = 0.2 K-1
 
-Current status: **Submitted**
+Current status: **Completed**
 
 Data are stored in **cedar.computecanada.ca**
 
