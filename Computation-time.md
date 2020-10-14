@@ -1,4 +1,4 @@
-List of simulations for 2-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
+1. List of simulations for 2-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
 
 Rotational constants used for a water molecule are given below
 
@@ -12,7 +12,7 @@ Expectation values are estimated at the last MC Pass in MC simulations.
 
 Initial configuration
 
-Lattice spacing is 6.0 Angstrom
+Lattice spacing is 10.0 Angstrom
 P = [33, 65]
 
 MC Blocks=1,000
@@ -66,9 +66,6 @@ Memory Utilized: 566.77 MB
 
 39413181
 
-
-
-
 Current status: Completed
 
 self.step in inputFile.py is a list of MC step size for angular DOFs.
@@ -76,3 +73,41 @@ self.step in inputFile.py is a list of MC step size for angular DOFs.
 self.step_trans = [0.2, 0.2]
 self.step = [0.2, 0.2]
 self.level = [2,2]
+
+
+2. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
+
+# Energy vs tau at fixed beta = 0.2 K-1
+
+Initial configuration
+
+Lattice spacing is 10.0 Angstrom
+P = [33, 65]
+
+MC Blocks=1,000
+
+MC Pass=100
+
+Data stored in graham.computecanada.ca
+
+## thread 1
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
+
+39413366
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
+
+39413368
+
+## thread 2
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
+
+39413767
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
+
+39413769
+
+
