@@ -114,11 +114,11 @@ Data stored in graham.computecanada.ca
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39425383
+39434056
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
-39425384
+39434057
 
 ## thread 2
 
