@@ -124,7 +124,7 @@ Data stored in graham.computecanada.ca
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39425455
+39434081
 
 Job Wall-clock time: 02:09:02
 Memory Utilized: 542.37 MB
@@ -137,16 +137,14 @@ Memory Utilized: 542.37 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39425505
+39434177
 
 Job Wall-clock time: 01:11:03
 Memory Utilized: 541.99 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
-39425506
-
-
+39434178
 
 ## thread 8
 
