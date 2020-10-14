@@ -40,8 +40,8 @@ Memory Utilized: 544.94 MB
 
 39422532
 
-Job Wall-clock time: 00:44:33
-Memory Utilized: 565.40 MB
+Job Wall-clock time: 00:57:05
+Memory Utilized: 542.41 MB
 
 ## thread 2
 
@@ -56,8 +56,8 @@ Memory Utilized: 542.89 MB
 
 39422959
 
-Job Wall-clock time: 00:40:23
-Memory Utilized: 567.13 MB
+Job Wall-clock time: 00:31:37
+Memory Utilized: 543.88 MB
 
 ## thread 4
 
@@ -88,10 +88,11 @@ Memory Utilized: 542.11 MB
 
 39423490
 
-Job Wall-clock time: 01:22:29
-Memory Utilized: 566.22 MB
+Job Wall-clock time: 00:15:18
+Memory Utilized: 542.12 MB
 
 
+***
 
 
 2. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
