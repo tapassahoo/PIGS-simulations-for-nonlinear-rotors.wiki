@@ -131,7 +131,7 @@ Memory Utilized: 542.37 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
-39425456
+39434083
 
 ## thread 4
 
