@@ -8,7 +8,7 @@ We have performed the simulations on q-TIP4P/F model potential. In our code we u
 
 Expectation values are estimated at the last MC Pass in MC simulations.
 
-1. 1. Energy vs tau at fixed beta = 0.2 K-1
+# Energy vs tau at fixed beta = 0.2 K-1
 
 Initial configuration
 
@@ -21,15 +21,25 @@ MC Pass=100
 
 Data stored in graham.computecanada.ca
 
-/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
-
-39411727
+## thread 1
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39411722
+39412238
 
-Number of OpenMP thread used = 1
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
+
+39412241
+
+## thread 2
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
+
+39412238
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
+
+39412241
 
 
 Current status: Completed
