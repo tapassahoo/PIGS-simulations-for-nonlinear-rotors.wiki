@@ -79,14 +79,14 @@ Memory Utilized: 565.61 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39413178
+39423488
 
 Job Wall-clock time: 00:07:27
 Memory Utilized: 566.33 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
-39413181
+39423490
 
 Job Wall-clock time: 01:22:29
 Memory Utilized: 566.22 MB
