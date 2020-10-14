@@ -19,6 +19,12 @@ MC Blocks=1,000
 
 MC Pass=100
 
+self.step in inputFile.py is a list of MC step size for angular DOFs.
+
+self.step_trans = [0.2, 0.2]
+self.step = [0.2, 0.2]
+self.level = [2,2]
+
 Data stored in graham.computecanada.ca
 
 ## thread 1
@@ -82,13 +88,10 @@ Memory Utilized: 566.33 MB
 
 39413181
 
-Current status: Completed
+Job Wall-clock time: 01:22:29
+Memory Utilized: 566.22 MB
 
-self.step in inputFile.py is a list of MC step size for angular DOFs.
 
-self.step_trans = [0.2, 0.2]
-self.step = [0.2, 0.2]
-self.level = [2,2]
 
 
 2. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
