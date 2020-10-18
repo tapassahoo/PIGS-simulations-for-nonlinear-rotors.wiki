@@ -138,7 +138,8 @@ Memory Utilized: 543.34 MB
 
 52949350
 
-
+Job Wall-clock time: 10:10:46
+Memory Utilized: 542.32 MB
 
 ## thread 4
 
@@ -152,6 +153,9 @@ Memory Utilized: 541.98 MB
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
 52949408
+
+Job Wall-clock time: 05:20:22
+Memory Utilized: 542.10 MB
 
 ## thread 8
 
