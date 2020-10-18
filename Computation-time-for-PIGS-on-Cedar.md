@@ -35,6 +35,8 @@ Data stored in cedar.computecanada.ca
 
 52949110
 
+Job Wall-clock time: 00:19:24
+Memory Utilized: 541.16 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
@@ -47,6 +49,8 @@ Data stored in cedar.computecanada.ca
 
 52949215
 
+Job Wall-clock time: 00:10:28
+Memory Utilized: 541.17 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
@@ -59,6 +63,9 @@ Data stored in cedar.computecanada.ca
 
 52949242
 
+Job Wall-clock time: 00:06:12
+Memory Utilized: 542.01 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
 52949243
@@ -69,6 +76,8 @@ Data stored in cedar.computecanada.ca
 
 52949248
 
+Job Wall-clock time: 00:11:06
+Memory Utilized: 542.43 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
