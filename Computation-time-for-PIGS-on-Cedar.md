@@ -124,6 +124,8 @@ Memory Utilized: 541.52 MB
 
 52949285
 
+Job Wall-clock time: 18:59:23
+Memory Utilized: 541.58 MB
 
 ## thread 2
 
