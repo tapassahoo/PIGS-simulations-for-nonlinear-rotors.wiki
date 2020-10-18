@@ -1,4 +1,4 @@
-1. List of simulations for 2-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
+# 1. List of simulations for 2-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
 
 Rotational constants used for a water molecule are given below
 
@@ -8,7 +8,7 @@ We have performed the simulations on q-TIP4P/F model potential. In our code we u
 
 Expectation values are estimated at the last MC Pass in MC simulations.
 
-# Energy vs tau at fixed beta = 0.2 K-1
+# 1. 1. Energy vs tau at fixed beta = 0.2 K-1
 
 Initial configuration
 
@@ -95,7 +95,7 @@ Memory Utilized: 542.12 MB
 ***
 
 
-2. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
+# 1. 2. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
 
 # Energy vs tau at fixed beta = 0.2 K-1
 
