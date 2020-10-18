@@ -22,7 +22,9 @@ MC Pass=100
 self.step in inputFile.py is a list of MC step size for angular DOFs.
 
 self.step_trans = [0.2, 0.2]
+
 self.step = [0.2, 0.2]
+
 self.level = [2,2]
 
 Data stored in cedar.computecanada.ca
@@ -43,49 +45,35 @@ Data stored in cedar.computecanada.ca
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39422958
+52949215
 
-Job Wall-clock time: 00:09:51
-Memory Utilized: 542.89 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
-39422959
+52949216
 
-Job Wall-clock time: 00:31:37
-Memory Utilized: 543.88 MB
 
 ## thread 4
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39424370
-
-Job Wall-clock time: 00:04:53
-Memory Utilized: 544.17 MB
+52949242
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
-39424371
-
-Job Wall-clock time: 00:16:15
-Memory Utilized: 542.25 MB
+52949243
 
 ## thread 8
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39423488
+52949248
 
-Job Wall-clock time: 00:03:31
-Memory Utilized: 542.11 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
-39423490
+52949249
 
-Job Wall-clock time: 00:15:18
-Memory Utilized: 542.12 MB
 
 
 ***
