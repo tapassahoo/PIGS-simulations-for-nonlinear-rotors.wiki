@@ -25,23 +25,19 @@ self.step_trans = [0.2, 0.2]
 self.step = [0.2, 0.2]
 self.level = [2,2]
 
-Data stored in graham.computecanada.ca
+Data stored in cedar.computecanada.ca
 
 ## thread 1
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
-39422531
+52949110
 
-Job Wall-clock time: 00:14:44
-Memory Utilized: 544.94 MB
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
 
-39422532
+52949132
 
-Job Wall-clock time: 00:57:05
-Memory Utilized: 542.41 MB
 
 ## thread 2
 
