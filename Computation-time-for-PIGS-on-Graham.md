@@ -197,41 +197,39 @@ Data stored in graham.computecanada.ca
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
-
-
-
+39651260
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
 
-
+39651262
 
 ## thread 2
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
+39651274
 
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
 
-/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
-
-
+39651275
 
 ## thread 4
 
-/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
 
 
 
-/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
 
 
 ## thread 8
 
-/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
 
 
-/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b64.out
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
 
 
 ***
