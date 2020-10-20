@@ -1,4 +1,4 @@
-1. List of simulations for 2-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
+# 1. List of simulations for 2-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
 
 Rotational constants used for a water molecule are given below
 
@@ -8,7 +8,7 @@ We have performed the simulations on q-TIP4P/F model potential. In our code we u
 
 Expectation values are estimated at the last MC Pass in MC simulations.
 
-# Energy vs tau at fixed beta = 0.2 K-1
+###  Energy vs tau at fixed beta = 0.2 K-1
 
 Initial configuration
 
@@ -43,7 +43,7 @@ Memory Utilized: 544.94 MB
 Job Wall-clock time: 00:57:05
 Memory Utilized: 542.41 MB
 
-## thread 2
+#####  thread 2
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
@@ -59,7 +59,7 @@ Memory Utilized: 542.89 MB
 Job Wall-clock time: 00:31:37
 Memory Utilized: 543.88 MB
 
-## thread 4
+##### thread 4
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
@@ -75,7 +75,7 @@ Memory Utilized: 544.17 MB
 Job Wall-clock time: 00:16:15
 Memory Utilized: 542.25 MB
 
-## thread 8
+##### thread 8
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
@@ -95,9 +95,9 @@ Memory Utilized: 542.12 MB
 ***
 
 
-2. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
+# 2. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
 
-# Energy vs tau at fixed beta = 0.2 K-1
+##  Energy vs tau at fixed beta = 0.2 K-1
 
 Initial configuration
 
@@ -110,7 +110,7 @@ MC Pass=100
 
 Data stored in graham.computecanada.ca
 
-## thread 1
+#####  thread 1
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
@@ -126,7 +126,7 @@ Memory Utilized: 542.21 MB
 Job Wall-clock time: 16:07:10
 Memory Utilized: 542.37 MB
 
-## thread 2
+#####  thread 2
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
@@ -142,7 +142,7 @@ Memory Utilized: 542.02 MB
 Job Wall-clock time: 08:04:34
 Memory Utilized: 541.93 MB
 
-## thread 4
+#####  thread 4
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
@@ -158,7 +158,7 @@ Memory Utilized: 542.02 MB
 Job Wall-clock time: 04:16:33
 Memory Utilized: 541.60 MB
 
-## thread 8
+#####  thread 8
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b32.out
 
@@ -178,9 +178,9 @@ Memory Utilized: 544.31 MB
 ***
 
 
-3. List of simulations for 2-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
+# 3. List of simulations for 2-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
 
-# Energy vs tau at fixed beta = 0.2 K-1
+##  Energy vs tau at fixed beta = 0.2 K-1
 
 Initial configuration
 
@@ -193,7 +193,7 @@ MC Pass=100
 
 Data stored in graham.computecanada.ca
 
-## thread 1
+#####  thread 1
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
@@ -203,7 +203,7 @@ Data stored in graham.computecanada.ca
 
 39652691
 
-## thread 2
+#####  thread 2
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
@@ -213,7 +213,7 @@ Data stored in graham.computecanada.ca
 
 39652933
 
-## thread 4
+#####  thread 4
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
@@ -223,7 +223,7 @@ Data stored in graham.computecanada.ca
 
 39652962
 
-## thread 8
+#####  thread 8
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
@@ -237,7 +237,7 @@ Data stored in graham.computecanada.ca
 
 # 4. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
 
-# Energy vs tau at fixed beta = 0.2 K-1
+##  Energy vs tau at fixed beta = 0.2 K-1
 
 Initial configuration
 
@@ -250,7 +250,7 @@ MC Pass=100
 
 Data stored in graham.computecanada.ca
 
-## thread 1
+#####  thread 1
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
