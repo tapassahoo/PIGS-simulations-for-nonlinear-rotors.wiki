@@ -233,9 +233,62 @@ Data stored in graham.computecanada.ca
 
 39652970
 
-
 ***
 
+# 4. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
+
+# Energy vs tau at fixed beta = 0.2 K-1
+
+Initial configuration
+
+Lattice spacing is 10.0 Angstrom
+P = [51, 101]
+
+MC Blocks=1,000
+
+MC Pass=100
+
+Data stored in graham.computecanada.ca
+
+## thread 1
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+39653564
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+39653565
+
+## thread 2
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+39653651
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+39653653
+
+## thread 4
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+39653682
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+39653683
+
+## thread 8
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+39653713
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+39653715
 
 
 
