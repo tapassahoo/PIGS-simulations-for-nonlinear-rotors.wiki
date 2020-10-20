@@ -193,7 +193,7 @@ MC Pass=100
 
 Data stored in graham.computecanada.ca
 
-#####  thread 1
+###  thread 1
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
@@ -203,7 +203,7 @@ Data stored in graham.computecanada.ca
 
 39652691
 
-#####  thread 2
+###  thread 2
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
@@ -213,7 +213,7 @@ Data stored in graham.computecanada.ca
 
 39652933
 
-#####  thread 4
+###  thread 4
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
@@ -223,7 +223,7 @@ Data stored in graham.computecanada.ca
 
 39652962
 
-#####  thread 8
+###  thread 8
 
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
 
