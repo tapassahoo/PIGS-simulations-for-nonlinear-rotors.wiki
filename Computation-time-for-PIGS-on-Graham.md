@@ -199,9 +199,15 @@ Data stored in graham.computecanada.ca
 
 39653937
 
+Job Wall-clock time: 00:35:18
+Memory Utilized: 564.72 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
 
 39653938
+
+Job Wall-clock time: 02:17:15
+Memory Utilized: 565.65 MB
 
 ###  thread 2
 
@@ -209,9 +215,15 @@ Data stored in graham.computecanada.ca
 
 39653923
 
+Job Wall-clock time: 00:21:41
+Memory Utilized: 564.98 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
 
 39653924
+
+Job Wall-clock time: 01:11:11
+Memory Utilized: 566.96 MB
 
 ###  thread 4
 
@@ -219,9 +231,15 @@ Data stored in graham.computecanada.ca
 
 39653893
 
+Job Wall-clock time: 00:10:31
+Memory Utilized: 567.36 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
 
 39653895
+
+Job Wall-clock time: 00:38:56
+Memory Utilized: 565.44 MB
 
 ###  thread 8
 
@@ -229,9 +247,15 @@ Data stored in graham.computecanada.ca
 
 39653826
 
+Job Wall-clock time: 00:06:36
+Memory Utilized: 566.73 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
 
 39653827
+
+Job Wall-clock time: 00:30:52
+Memory Utilized: 565.34 MB
 
 ***
 
@@ -256,6 +280,9 @@ Data stored in graham.computecanada.ca
 
 39653564
 
+Job Wall-clock time: 10:12:03
+Memory Utilized: 564.82 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
 
 39653565
@@ -266,9 +293,15 @@ Data stored in graham.computecanada.ca
 
 39653651
 
+Job Wall-clock time: 04:57:18
+Memory Utilized: 564.16 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
 
 39653653
+
+Job Wall-clock time: 18:50:11
+Memory Utilized: 564.68 MB
 
 ###  thread 4
 
@@ -276,9 +309,15 @@ Data stored in graham.computecanada.ca
 
 39653682
 
+Job Wall-clock time: 02:38:22
+Memory Utilized: 564.24 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
 
 39653683
+
+Job Wall-clock time: 10:15:00
+Memory Utilized: 567.13 MB
 
 ###  thread 8
 
@@ -286,9 +325,15 @@ Data stored in graham.computecanada.ca
 
 39653713
 
+Job Wall-clock time: 01:29:50
+Memory Utilized: 566.75 MB
+
 /scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
 
 39653715
+
+Job Wall-clock time: 05:20:55
+Memory Utilized: 566.72 MB
 
 
 
