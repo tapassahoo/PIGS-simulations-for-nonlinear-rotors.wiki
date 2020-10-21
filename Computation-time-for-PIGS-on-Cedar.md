@@ -237,3 +237,67 @@ Data stored in cedar.computecanada.ca
 53193668
 
 ***
+
+# 1. 4. Energy vs tau at fixed beta = 0.2 K-1
+
+Initial configuration
+
+Lattice spacing is 10.0 Angstrom
+P = [50, 100]
+
+MC Blocks=1,000
+
+MC Pass=100
+
+self.step in inputFile.py is a list of MC step size for angular DOFs.
+
+self.step_trans = [0.2, 0.2]
+
+self.step = [0.2, 0.2]
+
+self.level = [2,2]
+
+Data stored in cedar.computecanada.ca
+
+## thread 1
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b50.out
+
+53194046
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
+
+53194051
+
+## thread 2
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b50.out
+
+53194647
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
+
+53194655
+
+## thread 4
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b50.out
+
+53194876
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
+
+53194900
+
+## thread 8
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b50.out
+
+53195001
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
+
+53195006
+
+***
+
