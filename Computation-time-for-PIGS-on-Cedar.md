@@ -174,3 +174,66 @@ Memory Utilized: 543.46 MB
 
 Job Wall-clock time: 03:00:39
 Memory Utilized: 542.42 MB
+
+# 1. 3. Energy vs tau at fixed beta = 0.2 K-1
+
+Initial configuration
+
+Lattice spacing is 10.0 Angstrom
+P = [50, 100]
+
+MC Blocks=1,000
+
+MC Pass=100
+
+self.step in inputFile.py is a list of MC step size for angular DOFs.
+
+self.step_trans = [0.2, 0.2]
+
+self.step = [0.2, 0.2]
+
+self.level = [2,2]
+
+Data stored in cedar.computecanada.ca
+
+## thread 1
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+53193475
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread1-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+53193489
+
+## thread 2
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+53193571
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread2-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+53193573
+
+## thread 4
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+53193628
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread4-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+53193632
+
+## thread 8
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+53193663
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread8-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+53193668
+
+***
