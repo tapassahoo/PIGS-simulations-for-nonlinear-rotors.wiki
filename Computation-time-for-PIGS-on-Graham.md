@@ -257,6 +257,29 @@ Memory Utilized: 566.73 MB
 Job Wall-clock time: 00:30:52
 Memory Utilized: 565.34 MB
 
+###  thread 12
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread12-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+40018210
+
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread12-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+40018211
+
+###  thread 16
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread16-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+40018219
+
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread16-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+40018221
+
+
 ***
 
 # 4. List of simulations for 11-p-H2O: q-TIP4P/F potential and experimental rotational A, B, C constants
@@ -338,7 +361,25 @@ Memory Utilized: 566.75 MB
 Job Wall-clock time: 05:20:55
 Memory Utilized: 566.72 MB
 
+###  thread 12
 
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread12-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b50.out
+
+40018249
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread12-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
+
+40018250
+
+###  thread 16
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread16-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b50.out
+
+40018235
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread16-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
+
+40018236
 
 
 
