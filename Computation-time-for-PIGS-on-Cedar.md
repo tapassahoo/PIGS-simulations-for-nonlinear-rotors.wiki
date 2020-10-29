@@ -260,6 +260,27 @@ Memory Utilized: 564.39 MB
 Job Wall-clock time: 00:29:56
 Memory Utilized: 565.50 MB
 
+## thread 12
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread12-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+53989453
+
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread12-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+53989457
+
+## thread 16
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread16-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b50.out
+
+53989836
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread16-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System2-p-H2O-e0vsbeadsPIMC/pgR10.0n2b100.out
+
+53989831
+
 ***
 
 # 1. 4. Energy vs tau at fixed beta = 0.2 K-1
@@ -346,6 +367,26 @@ Memory Utilized: 565.23 MB
 
 Job Wall-clock time: 06:53:41
 Memory Utilized: 565.17 MB
+
+## thread 12
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread12-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b50.out
+
+53989967
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread12-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
+
+53989968
+
+## thread 16
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread16-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b50.out
+
+53989971
+
+/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-thread16-RotDOFs-Rpt10.0Angstrom-beta0.2Kinv-Blocks1000-Passes100-System11-p-H2O-e0vsbeadsPIMC/pgR10.0n11b100.out
+
+53989973
 
 ***
 
