@@ -40,5 +40,9 @@ Here I have performed 1) MolecularMove; 2) Bisection move; and 3) Naive move (us
                 
 Analysis incomplete: Skipped data from the beginning - 0, 10000. 
 
+
+Final results - Energy vs beta
+`/home/tapas/ResultsOfPIGS/PIGS-qTIP4P-RotBeads21-TransAndRotDOFs-Rpt6.0Angstrom-Energy-vs-beta-fixed-tau0.001Kinv-Blocks20000-Passes200-System2H2O-preskip*-postskip0.txt`
+
 ***
 
