@@ -7,7 +7,7 @@ Rotational constants used for a water molecule are given below
 ``B = 14.512 cm-1``
 ``C = 9.285 cm-1``
 
-We have performed the simulations on **q-TIP4P/F** model potential. In our code we use **caleng_qtip4p_rigid.f** subroutine.
+We have performed the simulations on **q-TIP4P/F** model potential. In our code we use **caleng_qtip4p_rigid.f/caleng_qtip4p_rigid_matt.f /caleng_qtip4p_rigid_spec_geometry.f** subroutine.
 
 **Expectation values are estimated at the last MC Pass in MC simulations.**
 
