@@ -29,7 +29,7 @@ Data stored in **tapas@graham.computecanada.ca**
 
 * `/scratch/tapas/nonlinear-rotors/PIGS-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
 
-Note - The simulation for the bead 161 is diverged.
+Note - The simulation for the bead 141 is diverged.
 
 
 * `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-params-matt-TransAndRotDOFs-Rpt6.0Angstrom-beta0.05Kinv-Blocks20000-Passes200-System2-p-H2O-e0vsbeads* `
