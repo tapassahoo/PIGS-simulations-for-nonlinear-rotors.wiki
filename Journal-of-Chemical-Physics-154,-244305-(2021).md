@@ -86,56 +86,43 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 ***
 
-## 2. List of simulations for 11-_p_-H2O
+- [x] **List of simulations for 11 _p_-H2O molecules**
 
-We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
+  We have performed the simulations on **q-TIP4P/F** model potential. In our code we use caleng_qtip4p_rigid.f subroutine.
 
-### 2. 1. Energy vs tau at fixed beta = 0.1 K-1
+  - [x] Energy vs tau at fixed beta = 0.1 K-1
 
-Current status: **Resubmitted** for r = [2.7-10.0] Angstrom
+  - [x] Data are stored in **graham.computecanada.ca** for r = [2.7-10.0] Angstrom
 
-Current status: **Submitted** for r = [2.5-2.6] Angstrom
+  - [x] Data are stored in **cedar.computecanada.ca** for r = [2.5,2.52,2.54,2.56,2.58,2.6,2.62,2.64,2.66,2.68,2.75] Angstrom
 
-Data are stored in **graham.computecanada.ca** for r = [2.7-10.0] Angstrom
+  - [x] A set of nearest neighboring distances -
 
-Data are stored in **cedar.computecanada.ca** for r = [2.5,2.52,2.54,2.56,2.58,2.6,2.62,2.64,2.66,2.68,2.75] Angstrom
+  * `r = [2.5,2.52,2.54,2.56,2.58,2.6,2.62,2.64,2.66,2.68,2.75] Angstrom `
 
-**A set of nearest neighbouring distances -**
+    `P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
 
-* `r = [2.5,2.52,2.54,2.56,2.58,2.6,2.62,2.64,2.66,2.68,2.75] Angstrom `
+  * `r = [2.7 - 5.0 in increment 0.1] Angstrom `
 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180, 200] `
+  * `r = [5.0 - 10.0 in increment 0.2] Angstrom `
 
-* `r = [2.7 - 5.0 in increment 0.1] Angstrom `
+  `P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140] `
 
-* `r = [5.0 - 10.0 in increment 0.2] Angstrom `
+  1. `/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-e0vsbeads81* `
 
-`P = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140] `
+    - [x] self.step in inputFile.py is a list of MC step sizes for angular DOFs.**
 
-`MC Blocks=20,000`
+    * self.step=[0.13,0.13,0.13,0.13,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05] `r = [2.4-2.5]` Angstrom
 
-`MC Pass=200`
+    * self.step=[0.17,0.16,0.15,0.14,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05] `r = [2.6-3.0]` Angstrom
 
-`/scratch/tapas/nonlinear-rotors/PIGS-qTIP4P-RotDOFs-Rpt*Angstrom-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-e0vsbeads81* `
+    * self.step=[0.2,0.18,0.16,0.15,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05] `r = [3.1-3.4]` Angstrom
 
-**self.step in inputFile.py is a list of MC step size for angular DOFs.**
+    * self.step=[0.3,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05] `r = [3.5-3.9]` Angstrom
 
-* self.step=[0.13,0.13,0.13,0.13,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05]
-**r = [2.4-2.5] Angstrom**
+    * self.step=[0.4,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05] r = [4.0-10.0]` Angstrom
 
-* self.step=[0.17,0.16,0.15,0.14,0.13,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.07,0.06,0.06,0.06,0.05]
-**r = [2.6-3.0] Angstrom**
-
-* self.step=[0.2,0.18,0.16,0.15,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
-**r = [3.1-3.4] Angstrom**
-
-* self.step=[0.3,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
-**r = [3.5-3.9] Angstrom**
-
-* self.step=[0.4,0.25,0.2,0.16,0.14,0.13,0.12,0.12,0.12,0.11,0.1,0.08,0.08,0.08,0.08,0.06,0.06,0.06,0.05]
-**r = [4.0-10.0] Angstrom**
-
-Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
+   - [x] Analysis incomplete: Skipped data from the beginning - 0, 5000. Final results are shown for preskip 0.
 
 ***
 
