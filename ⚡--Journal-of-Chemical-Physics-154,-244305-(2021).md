@@ -1,7 +1,7 @@
 
 1. The name of the article is 
 
-- [x] `[A path integral ground state approach for asymmetric top rotors with nuclear spin symmetry: Application to water chains](https://doi.org/10.1063/5.0053051)`
+- [x] [A path integral ground state approach for asymmetric top rotors with nuclear spin symmetry: Application to water chains](https://doi.org/10.1063/5.0053051)
 
 2. All the information for the data files used in the Journal of Chemical Physics 154,244305 (2021) are given below.
 
