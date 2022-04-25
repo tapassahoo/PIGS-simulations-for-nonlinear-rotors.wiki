@@ -10,14 +10,14 @@
 
 3. The name for the data files used in the Journal of Chemical Physics 154,244305 (2021) is given below.
 
-  - [x] Below the given files are for the `energy vs intermolecular` plot for N=2 _p_-H2O systems obtained from the Lanczos iteration algorithm.
+  - [x] Below the given files are for the `energy vs intermolecular` plot for 2 _p_-H2O systems obtained from the Lanczos iteration algorithm.
 
 ```
 ground-state-energy-vs-Rpt-lanc-2-p-H2O-jmax8-grid-20-20-niter600-qtip4p-correct.txt
 ground-state-energy-vs-Rpt-lanc-2-p-H2O-jmax10-grid-20-20-niter600-qtip4p-correct.txt
 ```
 
-  - [x] Below the given files are for the `energy vs intermolecular` plot for N=2 _p_-H2O systems from PIGS simulations.
+  - [x] Below the given files are for the `energy vs intermolecular` plot for 2 _p_-H2O systems from PIGS simulations.
 ```
 /Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.5Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-preskip0-postskip0.txt
 /Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.52Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-preskip0-postskip0.txt
@@ -82,7 +82,7 @@ ground-state-energy-vs-Rpt-lanc-2-p-H2O-jmax10-grid-20-20-niter600-qtip4p-correc
 /Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Energy-vs-R-fixed-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-preskip0-postskip0-tot.pdf
 ```
 
-  - [x] Below the given files are for the `energy vs intermolecular` plot for N=11 _p_-H2O systems.
+  - [x] Below the given files are for the `energy vs intermolecular` plot for 11 _p_-H2O systems.
 ```
 /Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.5Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
 /Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.52Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
