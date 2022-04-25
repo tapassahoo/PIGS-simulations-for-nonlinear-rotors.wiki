@@ -12,6 +12,8 @@
 
 - [x] 
 
+***
+
 4. Names of the files that are obtained from the simulations are enumerated below.
 
 - [x] Rotational constants of a water molecule are  
@@ -20,10 +22,13 @@ A = 27.877 cm-1
 B = 14.512 cm-1
 C = 9.285 cm-1.
 ```
+***
 
 - [x] List of simulations for 2 _p_-H2O molecules
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use `caleng_qtip4p_rigid.f` subroutine.
+
+***
 
 - [x] **Energy vs tau at fixed beta = 0.1 K-1**
 
