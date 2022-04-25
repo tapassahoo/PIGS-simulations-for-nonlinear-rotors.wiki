@@ -8,9 +8,71 @@
 /Users/tsahoo/academic-project/outputs/results-of-pigs/
 ```
 
-3. All the information for the data files used in the Journal of Chemical Physics 154,244305 (2021) are given below.
+3. The name for the data files used in the Journal of Chemical Physics 154,244305 (2021) is given below.
 
-- [x] 
+```
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.5Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.52Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.54Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.56Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.58Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.6Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.62Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.64Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.66Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.68Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.7Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.75Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.8Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.9Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.0Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.1Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.2Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.3Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.4Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.5Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.6Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.7Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.8Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt3.9Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.0Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.1Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.2Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.3Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.4Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.5Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.6Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.7Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.8Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt4.9Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt5.0Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt5.2Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt5.4Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt5.6Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt5.8Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt6.0Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt6.2Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt6.4Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt6.6Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt6.8Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt7.0Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt7.2Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt7.4Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt7.6Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt7.8Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt8.0Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt8.2Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt8.4Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt8.6Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt8.8Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt9.0Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt9.2Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt9.4Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt9.6Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt9.8Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt10.0Angstrom-Energy-vs-tau-fixed-beta0.2Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0.txt
+/Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Energy-vs-R-fixed-beta0.1Kinv-Blocks20000-Passes200-System11-p-H2O-preskip0-postskip0-tot.pdf
+```
 
 ***
 
