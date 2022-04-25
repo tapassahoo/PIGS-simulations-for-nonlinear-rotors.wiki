@@ -1,4 +1,4 @@
-### ⚡ Name of the article is 
+> ### Name of the article is 
 
 - [x] [A path integral ground state approach for asymmetric top rotors with nuclear spin symmetry: Application to water chains](https://doi.org/10.1063/5.0053051)
 
