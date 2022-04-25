@@ -16,13 +16,13 @@
 
 Rotational constants used for a water molecule are given below 
 
-```
+
 A = 27.877 <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 
 
 B = 14.512 cm-1
 C = 9.285 cm-1
-```
+
 
 ## 1. List of simulations for 2-_p_-H2O
 
