@@ -22,13 +22,10 @@ A = 27.877 cm-1
 B = 14.512 cm-1
 C = 9.285 cm-1.
 ```
-***
 
 - [x] List of simulations for 2 _p_-H2O molecules
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use `caleng_qtip4p_rigid.f` subroutine.
-
-***
 
 - [x] **Energy vs tau at fixed beta = 0.1 K-1**
 
@@ -67,7 +64,7 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
     - [x] Analysis complete: Skipped data from the beginning - 0, 10000, 15000. Final results are shown for preskip 0.
 
-***
+
 
 ### 1. 2. Energy vs tau at fixed beta = 0.2 K-1
 
