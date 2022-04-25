@@ -14,6 +14,7 @@
 
 ```
 ground-state-energy-vs-Rpt-lanc-2-p-H2O-jmax8-grid-20-20-niter600-qtip4p-correct.txt
+ground-state-energy-vs-Rpt-lanc-2-p-H2O-jmax9-grid-20-20-niter600-qtip4p-correct.txt
 ground-state-energy-vs-Rpt-lanc-2-p-H2O-jmax10-grid-20-20-niter600-qtip4p-correct.txt
 ```
 
