@@ -12,13 +12,15 @@
 
 - [x] 
 
-### ⚡ Names of the files that are obtained from the simulations are enumerated below.
+4. Names of the files that are obtained from the simulations are enumerated below.
 
 Rotational constants used for a water molecule are given below 
 
-``A = 27.877 cm-1``
-``B = 14.512 cm-1``
-``C = 9.285 cm-1``
+```
+A = 27.877 cm-1
+B = 14.512 cm-1
+C = 9.285 cm-1
+```
 
 ## 1. List of simulations for 2-_p_-H2O
 
