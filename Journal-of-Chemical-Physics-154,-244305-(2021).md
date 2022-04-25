@@ -11,6 +11,13 @@
 3. The name for the data files used in the Journal of Chemical Physics 154,244305 (2021) is given below.
 
   - [x] Below the given files are for the `energy vs intermolecular` plot for N=2 _p_-H2O systems.
+
+```
+ground-state-energy-vs-Rpt-lanc-2-p-H2O-jmax8-grid-20-20-niter600-qtip4p-correct.txt
+ground-state-energy-vs-Rpt-lanc-2-p-H2O-jmax10-grid-20-20-niter600-qtip4p-correct.txt
+```
+
+  - [x] Below the given files are for the `energy vs intermolecular` plot for N=2 _p_-H2O systems.
 ```
 /Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.5Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-preskip0-postskip0.txt
 /Users/tsahoo/academic-project/outputs/results-of-pigs/PIGS-qTIP4P-RotDOFs-Rpt2.52Angstrom-Energy-vs-tau-fixed-beta0.1Kinv-Blocks20000-Passes200-System2-p-H2O-preskip0-postskip0.txt
