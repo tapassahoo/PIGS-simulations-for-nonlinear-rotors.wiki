@@ -27,9 +27,7 @@ We have performed the simulations on **q-TIP4P/F** model potential. In our code 
 
 - [x] **Energy vs tau at fixed beta = 0.1 K-1**
 
-Current status: **Complete**
-
-Data are stored in **graham.computecanada.ca** for r = [2.7-10.0] Angstrom
+  - [x] Data is stored in `graham.computecanada.ca` for r = [2.7-10.0] Angstrom
 
 Data are stored in **cedar.computecanada.ca** for r = [2.5,2.52,2.54,2.56,2.58,2.6,2.62,2.64,2.66,2.68,2.75] Angstrom
 
