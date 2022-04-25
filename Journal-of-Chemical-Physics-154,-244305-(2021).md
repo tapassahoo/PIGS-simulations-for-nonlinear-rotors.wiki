@@ -25,7 +25,7 @@ C = 9.285 cm-1.
 
 We have performed the simulations on **q-TIP4P/F** model potential. In our code we use `caleng_qtip4p_rigid.f` subroutine.
 
-- [x] `**Energy vs tau at fixed beta = 0.1 K-1**`
+- [x] **Energy vs tau at fixed beta = 0.1 K-1**
 
 Current status: **Complete**
 
