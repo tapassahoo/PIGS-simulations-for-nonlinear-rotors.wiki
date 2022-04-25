@@ -1,10 +1,11 @@
-> ### Name of the article is 
 
-- [x] [A path integral ground state approach for asymmetric top rotors with nuclear spin symmetry: Application to water chains](https://doi.org/10.1063/5.0053051)
+1. The name of the article is 
 
-### ⚡ All the information for the data files used in the Journal of Chemical Physics 154,244305 (2021) are given below.
+- [x] `[A path integral ground state approach for asymmetric top rotors with nuclear spin symmetry: Application to water chains](https://doi.org/10.1063/5.0053051)`
 
-### ⚡ Name of the directory on my MacBook Pro is
+2. All the information for the data files used in the Journal of Chemical Physics 154,244305 (2021) are given below.
+
+3. The name of the directory on my MacBook Pro is
 ```
 /Users/tsahoo/academic-project/outputs/results-of-pigs/
 ```
